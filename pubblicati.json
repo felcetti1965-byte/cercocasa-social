@@ -3888,6 +3888,115 @@
    "prezzo": "€ 67.158",
    "comune": "Todi",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6305"
+  },
+  {
+   "id": 6288,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T05:50",
+   "titolo": "Vendita Casa Indipendente Periferia Terni",
+   "prezzo": "€ 158.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6288/copertina-da3f5cc29f.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6288",
+   "facebook_id": "2207599253197315",
+   "instagram_id": "17875193817644657"
+  },
+  {
+   "id": 6310,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T05:55",
+   "titolo": "Casale Vendita Sant'Egidio",
+   "prezzo": "€ 240.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6310/copertina-69cdeb43d2.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6310",
+   "facebook_id": "1951231799180549",
+   "instagram_id": "18117339821523624"
+  },
+  {
+   "id": 5729,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T05:59",
+   "titolo": "Affitto Villa Ponte Rio Perugia",
+   "prezzo": "€ 1.200/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5729/copertina-2de864036c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5729",
+   "facebook_id": "1673426611142390",
+   "instagram_id": "18138641287578327"
+  },
+  {
+   "id": 4665,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T06:04",
+   "titolo": "Appartamento all’asta a Orvieto, Via Teodorico Ranieri n° 27",
+   "prezzo": "€ 218.138",
+   "comune": "Orvieto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4665/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4665",
+   "facebook_id": "1641413254697451",
+   "instagram_id": "18460853659131381"
+  },
+  {
+   "id": 6258,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T06:09",
+   "titolo": "Appartamento all’asta a Spoleto, Frazione Valle San Martino – 4 locali",
+   "prezzo": "€ 9.088",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6258/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6258",
+   "facebook_id": "2657338538114363",
+   "instagram_id": "17917024038558136"
+  },
+  {
+   "id": 6287,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-29T06:13",
+   "titolo": "Vendita Appartamento Terni Centro",
+   "prezzo": "€ 169.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6287/copertina-e7d4383b83.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6287",
+   "facebook_id": "1689717905884749",
+   "instagram_id": "18019660106966937"
+  },
+  {
+   "id": 6256,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b0bc406a4da81b8744bccb1",
+   "data": "2026-11-29T06:19:53",
+   "titolo": "Appartamento all’asta a Gualdo Cattaneo, Via San Silvestro – 4 locali",
+   "prezzo": "€ 34.798",
+   "comune": "Gualdo Cattaneo",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6256"
   }
  ],
  "versione": 7
