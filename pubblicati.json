@@ -3997,6 +3997,115 @@
    "prezzo": "€ 34.798",
    "comune": "Gualdo Cattaneo",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6256"
+  },
+  {
+   "id": 6286,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T05:53",
+   "titolo": "Appartamento Vendita Campitello Terni",
+   "prezzo": "€ 118.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6286/copertina-e9f8bc9067.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6286",
+   "facebook_id": "1493850276144125",
+   "instagram_id": "18114083942082116"
+  },
+  {
+   "id": 6309,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T05:58",
+   "titolo": "Vendita Appartamento Ristrutturato Via XX Settembre Perugia",
+   "prezzo": "€ 280.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6309/copertina-153d810857.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6309",
+   "facebook_id": "1804992667376579",
+   "instagram_id": "17958987705027765"
+  },
+  {
+   "id": 5726,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T06:02",
+   "titolo": "Appartamento Affitto Residence Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5726/copertina-9d113707d3.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5726",
+   "facebook_id": "1717278386770755",
+   "instagram_id": "17997117069026522"
+  },
+  {
+   "id": 4661,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T06:07",
+   "titolo": "Appartamento all’asta a Narni, Strada Amerina, 3 – piano terra",
+   "prezzo": "€ 20.461",
+   "comune": "Narni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4661/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4661",
+   "facebook_id": "2658476064649031",
+   "instagram_id": "18177925714454892"
+  },
+  {
+   "id": 5217,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T06:12",
+   "titolo": "Appartamento all’asta a Spoleto, Via Romania – 4 locali",
+   "prezzo": "€ 124.650",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5217/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5217",
+   "facebook_id": "1147073811586411",
+   "instagram_id": "18080955152758050"
+  },
+  {
+   "id": 6269,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-11-30T06:16",
+   "titolo": "Vendita Appartamento Zona Piazza Dalmazia Terni",
+   "prezzo": "€ 125.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6269/copertina-783786f667.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6269",
+   "facebook_id": "3372051636323351",
+   "instagram_id": "17894844534622032"
+  },
+  {
+   "id": 6286,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b0d1644aed1e2be5ae7984a",
+   "data": "2026-11-30T06:23:04",
+   "titolo": "Appartamento Vendita Campitello Terni",
+   "prezzo": "€ 118.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6286"
   }
  ],
  "versione": 7

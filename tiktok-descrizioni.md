@@ -1,13 +1,13 @@
-# TikTok del 29/11/2026
+# TikTok del 30/11/2026
 
-## Asta Perugia
+## Vendita Terni
 
 ```
-🏠 Appartamento all’asta a Gualdo Cattaneo, Via San Silvestro – 4 locali
-⚖️ All'asta a Gualdo Cattaneo: si parte € 34.798!
-4 locali · 97 m²
-Annuncio di AFFARI IN ASTA TERNI
+🏠 Appartamento Vendita Campitello Terni
+🏠 Nuova in vendita a Terni: € 118.000
+2 bagni · 129 m²
+Annuncio di DALMAZIA IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6256) · link in bio
-#gualdocattaneo #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6286) · link in bio
+#terni #umbria #casainvendita #case #immobiliare
 ```
