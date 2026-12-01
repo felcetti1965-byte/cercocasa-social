@@ -1,0 +1,45 @@
+name: Reel programmati (contenuti nel feed Instagram)
+
+# Pubblica i reel di reel-programmati/calendario.json nel giorno indicato, alle 12:37 italiane.
+# Per aggiungerne uno: metti il video nella cartella e una riga nel calendario.
+on:
+  schedule:
+    - cron: "37 11 * * *"
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Solo prova (non pubblica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reel-programmati
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa programmi
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Pubblica il reel del giorno
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          ARG=""
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.prova }}" != "false" ] && ARG="--prova"
+          python reel_programmati.py $ARG
+      - name: Ricorda i reel usciti
+        run: |
+          git config user.name "cercocasa-bot"; git config user.email "bot@cercocasaumbria.it"
+          git add reel-programmati/calendario.json
+          git diff --cached --quiet || git commit -m "Reel programmato del $(date +%F)"
+          git pull -q --rebase && git push
