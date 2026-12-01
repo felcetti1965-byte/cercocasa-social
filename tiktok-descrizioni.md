@@ -1,13 +1,13 @@
-# TikTok del 30/11/2026
+# TikTok del 01/12/2026
 
-## Vendita Terni
+## Vendita Perugia
 
 ```
-🏠 Appartamento Vendita Campitello Terni
-🏠 Nuova in vendita a Terni: € 118.000
-2 bagni · 129 m²
-Annuncio di DALMAZIA IMMOBILIARE
+🏠 Perugia - Ponte San Giovanni - Casa Indipendente con Giardino
+🏠 Nuova in vendita a Perugia: € 265.000
+7 locali · 3 bagni · 300 m²
+Annuncio di AGENZIA VALORE IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6286) · link in bio
-#terni #umbria #casainvendita #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6316) · link in bio
+#perugia #umbria #casainvendita #case #immobiliare
 ```

@@ -4106,6 +4106,115 @@
    "prezzo": "€ 118.000",
    "comune": "Terni",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6286"
+  },
+  {
+   "id": 6268,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T05:52",
+   "titolo": "Vendita Appartamento Via Narni Terni",
+   "prezzo": "€ 150.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6268/copertina-942a9fbc5d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6268",
+   "facebook_id": "29927719810250170",
+   "instagram_id": "18121380962152150"
+  },
+  {
+   "id": 6316,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T05:57",
+   "titolo": "Perugia - Ponte San Giovanni - Casa Indipendente con Giardino",
+   "prezzo": "€ 265.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6316/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6316",
+   "facebook_id": "1323545363238944",
+   "instagram_id": "18122060246097084"
+  },
+  {
+   "id": 5723,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T06:02",
+   "titolo": "Appartamento Affitto Semicentro Perugia",
+   "prezzo": "€ 1.300/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5723/copertina-697efbd42a.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5723",
+   "facebook_id": "28882064788142111",
+   "instagram_id": "18127152407481723"
+  },
+  {
+   "id": 4679,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T06:07",
+   "titolo": "Appartamento all’asta a Fabro, Via Salvatore Quasimodo",
+   "prezzo": "€ 52.835",
+   "comune": "Fabro",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4679/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4679",
+   "facebook_id": "2239905820261761",
+   "instagram_id": "18117356342523039"
+  },
+  {
+   "id": 5218,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T06:11",
+   "titolo": "Appartamento all’asta a Spoleto, Località Molinaccio, Valle San Martino – 3 locali",
+   "prezzo": "€ 60.000",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5218/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5218",
+   "facebook_id": "1799783337982477",
+   "instagram_id": "18114727064184713"
+  },
+  {
+   "id": 6267,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-01T06:16",
+   "titolo": "Vendita Appartamento in Centro Terni",
+   "prezzo": "€ 145.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6267/copertina-e4357dc9da.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6267",
+   "facebook_id": "1859311918546992",
+   "instagram_id": "18100727096445705"
+  },
+  {
+   "id": 6316,
+   "tt": "vendita-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b0e68ad64b8a5f9d0cff46a",
+   "data": "2026-12-01T06:27:00",
+   "titolo": "Perugia - Ponte San Giovanni - Casa Indipendente con Giardino",
+   "prezzo": "€ 265.000",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6316"
   }
  ],
  "versione": 7
