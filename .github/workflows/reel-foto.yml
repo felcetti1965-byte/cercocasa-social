@@ -1,0 +1,26 @@
+name: Foto per reel (temporaneo)
+on:
+  push:
+    branches: [reel-foto]
+    paths: [".github/workflows/reel-foto.yml"]
+permissions:
+  contents: write
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p foto-reel
+          for u in \
+            uploads/properties/6268/copertina-942a9fbc5d.webp \
+            uploads/properties/6267/copertina-e4357dc9da.webp \
+            uploads/properties/6316/miogest-1.jpg \
+            uploads/properties/6309/copertina-153d810857.webp \
+            uploads/properties/4661/asta-1.webp; do
+            id=$(echo $u | cut -d/ -f3); ext=${u##*.}
+            curl -sSL -A "Mozilla/5.0" -o foto-reel/$id.$ext "https://www.cercocasaumbria.it/$u" || echo "errore $u"
+          done
+          ls -la foto-reel
+          git config user.name cercocasa-bot; git config user.email bot@cercocasaumbria.it
+          git add -f foto-reel && git commit -qm "foto per reel" && git push -q origin reel-foto
