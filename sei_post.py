@@ -1162,14 +1162,30 @@ def tempo_copertina():
 
 
 def pubblica_instagram_reel(video, testo_ig):
-    """come cs.pubblica_instagram, ma con la copertina sul post (non sul primo fotogramma della sigla)"""
+    """come cs.pubblica_instagram, ma con la copertina sul post (non sul primo fotogramma della sigla).
+    Con IG_FORMATO=storie (predefinito dal 1/12/2026) l'annuncio va nelle Storie e NON nel feed:
+    gli annunci automatici nel feed avevano 0 interazioni e abbassavano la copertura del profilo."""
     offset = tempo_copertina()
     originale = cs.HTTP.post
+    storie = os.environ.get("IG_FORMATO", "storie") == "storie"
+    if storie:
+        corto = Path(video).with_name(Path(video).stem + "-storia.mp4")
+        try:   # le Storie accettano al massimo 60 secondi
+            cs.ff("-i", video, "-t", "59", "-c", "copy", "-movflags", "+faststart", corto)
+            video = corto
+        except Exception as e:
+            cs.log("  Storia: taglio a 59 s non riuscito, uso il video intero:", e)
+        cs.log("  Instagram: pubblico come STORIA (non nel feed)")
 
     def post_con_copertina(url, *a, **kw):
         dati = kw.get("data")
         if isinstance(dati, dict) and dati.get("media_type") == "REELS":
-            dati["thumb_offset"] = str(offset)
+            if storie:
+                dati["media_type"] = "STORIES"
+                for k in ("caption", "thumb_offset", "share_to_feed"):
+                    dati.pop(k, None)
+            else:
+                dati["thumb_offset"] = str(offset)
         return originale(url, *a, **kw)
 
     cs.HTTP.post = post_con_copertina

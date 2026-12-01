@@ -74,6 +74,8 @@ jobs:
           SOCIAL_SEI: ${{ inputs.social || 'facebook,instagram' }}
           PAUSA_MINUTI: ${{ vars.PAUSA_MINUTI || '3' }}
           MODO_GIORNALIERO: ${{ vars.MODO_GIORNALIERO || 'sei' }}
+          # storie = annunci nelle Storie Instagram (non nel feed); reel = come prima
+          IG_FORMATO: ${{ vars.IG_FORMATO || 'storie' }}
         run: |
           PROVA=""
           [ "${{ inputs.prova }}" = "true" ] && PROVA="--prova"
