@@ -1,0 +1,18 @@
+name: Annunci con 20 foto (temporaneo)
+on:
+  push:
+    branches: [annunci-20foto]
+    paths: [".github/workflows/annunci-20foto.yml", "cerca20.py"]
+permissions:
+  contents: write
+jobs:
+  cerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -r requirements.txt
+      - run: python cerca20.py
+      - run: |
+          git config user.name cercocasa-bot; git config user.email bot@cercocasaumbria.it
+          git add -f annunci20.json && git commit -qm "annunci con 20 foto" && git push -q origin annunci-20foto
