@@ -40,8 +40,8 @@ for n,nome in nomi.items():
     fc=(f"[0:v]subtitles={nome}.ass[s];[s][1:v]overlay=50:270[v0];"
         f"[2:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p,fade=in:st=0:d=0.4[o];"
         f"[v0]fps=30,format=yuv420p,setsar=1[v1];[v1][o]concat=n=2:v=1:a=0[v];"
-        f"[0:a]apad=pad_dur=3,atrim=0:{dur+3:.2f},afade=out:st={dur:.2f}:d=0.6,loudnorm=I=-14:TP=-1.5,aresample=48000[a]")
-    subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i','logo-190.png','-loop','1','-t','3','-i','outro.png',
+        f"[0:a]apad=pad_dur=4,atrim=0:{dur+4:.2f},afade=out:st={dur:.2f}:d=0.6,loudnorm=I=-14:TP=-1.5,aresample=48000[a]")
+    subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i','logo-190.png','-loop','1','-t','4','-i','outro.png',
         '-filter_complex',fc,'-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-b:a','160k',
         '-bsf:v','h264_metadata=sample_aspect_ratio=1/1','-aspect','9:16','-movflags','+faststart',out],check=True)
     print(out)
