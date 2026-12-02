@@ -10,11 +10,13 @@ av, script_f, chip, out, *foto = sys.argv[1:]
 righe = [l.split('|', 1) for l in open(script_f).read().strip().split('\n')]
 dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', av]))
 n = len(foto); per = dur / n
+import os
+BW = int(os.environ.get('BUSTO_LARGHEZZA', '680')); BX = os.environ.get('BUSTO_X', 'W-w+150')
 
 # sottotitoli: tempo di ogni frase proporzionale al parlato, testo mostrato con le cifre
 ass = ["[Script Info]", "PlayResX: 1080", "PlayResY: 1920", "", "[V4+ Styles]",
        "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
-       "Style: S,Montserrat,80,&H00FFFFFF,&H00141414,&H64000000,1,1,8,4,2,60,60,930", "", "[Events]",
+       "Style: S,Montserrat,80,&H00FFFFFF,&H00141414,&H96000000,1,1,8,5,8,60,60,450", "", "[Events]",
        "Format: Layer, Start, End, Style, Text"]
 tot_p = sum(len(p) for p, _ in righe); t = 0.2; disp = dur - 0.4
 for parlato, mostra in righe:
@@ -47,7 +49,7 @@ g.save('sfumatura.png')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '1', '-i', av, '-frames:v', '1', 'verde.png'], check=True)
 px = Image.open('verde.png').convert('RGB').getpixel((40, 40)); verde = '0x%02X%02X%02X' % px
 
-inp = ['-i', av, '-i', 'logo-190.png', '-i', 'chip.png', '-i', 'sfumatura.png', '-loop', '1', '-t', '4', '-i', 'outro.png']
+inp = ['-i', av, '-i', 'logo-250.png', '-i', 'chip.png', '-i', 'sfumatura.png', '-loop', '1', '-t', '4', '-i', 'outro.png']
 for p in foto:
     inp += ['-loop', '1', '-t', f'{per:.3f}', '-i', p]
 fc = []; fr = int(per * 30)
@@ -57,10 +59,10 @@ for i in range(n):
               f"zoompan=z='1+0.07*on/{fr}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,"
               f"trim=duration={per:.3f},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[p{i}]")
 fc.append(''.join(f'[p{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=0[foto]")
-fc.append(f"[foto][3:v]overlay=0:0[fs]")
-fc.append(f"[0:v]fps=30,chromakey={verde}:0.16:0.06,despill=type=green,scale=800:-1,format=yuva420p[busto]")
-fc.append(f"[fs][busto]overlay=(W-w)/2:H-h+230:shortest=1,setsar=1[x1]")
-fc.append(f"[x1][1:v]overlay=50:270[x2];[x2][2:v]overlay=W-w-50:300[x3];[x3]subtitles=annuncio2.ass,format=yuv420p,setsar=1[v3]")
+fc.append(f"[foto]null[fs]")
+fc.append(f"[0:v]fps=30,chromakey={verde}:0.16:0.06,despill=type=green,scale={BW}:-1,format=yuva420p[busto]")
+fc.append(f"[fs][busto]overlay={BX}:H-h:shortest=1,setsar=1[x1]")
+fc.append(f"[x1][1:v]overlay=36:120[x2];[x2][2:v]overlay=W-w-50:300[x3];[x3]subtitles=annuncio2.ass,format=yuv420p,setsar=1[v3]")
 fc.append(f"[4:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p,fade=in:st=0:d=0.4[o];[v3][o]concat=n=2:v=1:a=0[v]")
 fc.append(f"[0:a]apad=pad_dur=4,atrim=0:{dur + 4:.2f},afade=out:st={dur:.2f}:d=0.6,loudnorm=I=-14:TP=-1.5,aresample=48000[a]")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[a]',
