@@ -1,0 +1,21 @@
+name: Scarica video avatar (temporaneo)
+on:
+  push:
+    branches: [scarica-avatar]
+    paths: [".github/workflows/scarica-avatar.yml", "avatar-url.txt"]
+permissions:
+  contents: write
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p avatar-video
+          while IFS='|' read -r nome url; do
+            [ -z "$nome" ] && continue
+            curl -sSL -o "avatar-video/$nome.mp4" "$url" || echo "errore $nome"
+          done < avatar-url.txt
+          ls -la avatar-video
+          git config user.name cercocasa-bot; git config user.email bot@cercocasaumbria.it
+          git add -f avatar-video && git commit -qm "video avatar" && git push -q origin scarica-avatar
