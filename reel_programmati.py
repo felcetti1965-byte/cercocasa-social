@@ -53,7 +53,18 @@ if prova:
 if v.get("immagini"):
     ris = pubblica_carosello(v["immagini"], v["testo"])
 else:
-    ris = cs.pubblica_instagram(str(CAL.parent / v["video"]), v["testo"])
+    # copertina: fotogramma a 1,5 s (non il primo, che può essere nero)
+    originale = cs.HTTP.post
+    def post_copertina(url, *a, **kw):
+        d = kw.get("data")
+        if isinstance(d, dict) and d.get("media_type") == "REELS":
+            d["thumb_offset"] = str(v.get("copertina_ms", 1500))
+        return originale(url, *a, **kw)
+    cs.HTTP.post = post_copertina
+    try:
+        ris = cs.pubblica_instagram(str(CAL.parent / v["video"]), v["testo"])
+    finally:
+        cs.HTTP.post = originale
 v["pubblicato"] = str(ris or "") or oggi
 CAL.write_text(json.dumps(voci, ensure_ascii=False, indent=2) + "\n")
 cs.log("Fatto:", ris)
