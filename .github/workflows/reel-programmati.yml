@@ -5,6 +5,9 @@ name: Reel programmati (contenuti nel feed Instagram)
 on:
   schedule:
     - cron: "37 11 * * *"
+    # riserve: GitHub a volte salta o ritarda gli orari; se il post del giorno è già uscito non fanno niente
+    - cron: "17 13 * * *"
+    - cron: "47 15 * * *"
   workflow_dispatch:
     inputs:
       prova:
