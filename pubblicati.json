@@ -4215,6 +4215,115 @@
    "prezzo": "€ 265.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6316"
+  },
+  {
+   "id": 6324,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:06",
+   "titolo": "Terni - Appartamento Ristrutturato",
+   "prezzo": "€ 170.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6324/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6324",
+   "facebook_id": "1841284600253475",
+   "instagram_id": "18185503312442185"
+  },
+  {
+   "id": 6323,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:11",
+   "titolo": "Appartamento in vendita",
+   "prezzo": "€ 153.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6323/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6323",
+   "facebook_id": "1548477153971849",
+   "instagram_id": "18087165077396888"
+  },
+  {
+   "id": 5711,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:17",
+   "titolo": "Affitto Via Bonazzi Centro Storico Perugia",
+   "prezzo": "€ 1.200/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5711/copertina-0adbe56674.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5711",
+   "facebook_id": "1821595065715933",
+   "instagram_id": "18137107304480318"
+  },
+  {
+   "id": 4678,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:21",
+   "titolo": "Appartamento all’asta a Fabro, Via del Ponte – seminterrato",
+   "prezzo": "€ 109.877",
+   "comune": "Fabro",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4678/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4678",
+   "facebook_id": "3038217976541917",
+   "instagram_id": "18124484843093469"
+  },
+  {
+   "id": 5219,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:26",
+   "titolo": "Appartamento all’asta a Spoleto, Frazione Beroide, Via Ponte Basso – 6 locali",
+   "prezzo": "€ 54.675",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5219/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5219",
+   "facebook_id": "2179499275980860",
+   "instagram_id": "18145625488618771"
+  },
+  {
+   "id": 6262,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-02T03:30",
+   "titolo": "Villa con Piscina Vendita Piedimonte Terni",
+   "prezzo": "€ 420.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6262/copertina-02f8152ce9.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6262",
+   "facebook_id": "1645573823157308",
+   "instagram_id": "18149332171571350"
+  },
+  {
+   "id": 6257,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b0f927eb09409b235facb3b",
+   "data": "2026-12-02T03:37:36",
+   "titolo": "Appartamento all’asta a Spoleto, Valle San Martino – 3 locali",
+   "prezzo": "€ 33.750",
+   "comune": "Spoleto",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6257"
   }
  ],
  "versione": 7
