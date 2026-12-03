@@ -14,12 +14,12 @@ jobs:
         env:
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
         run: |
-          pip install -q requests
+          pip install -q requests Pillow
           mkdir -p tmp-reel/foto tmp-reel/voce
           FASE=$(head -1 tmp-reel/fai.txt 2>/dev/null || echo dati)
           echo "fase $FASE"
           if [ "$FASE" = "dati" ]; then
-          python - <<'PY' > tmp-reel/log.txt 2>&1
+          python - <<'PY' > tmp-reel/log.txt 2>&1 || true
           import json, sys, requests, os
           sys.path.insert(0, '.')
           import cercocasa_social as c
@@ -49,7 +49,7 @@ jobs:
           PY
           fi
           if [ "$FASE" = "voce" ]; then
-          python - <<'PY' > tmp-reel/log-voce.txt 2>&1
+          python - <<'PY' > tmp-reel/log-voce.txt 2>&1 || true
           import json, os, requests
           k = os.environ.get('ELEVENLABS_KEY', '')
           cfg = json.load(open('tmp-reel/voce.json'))
