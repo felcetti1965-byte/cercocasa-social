@@ -1,0 +1,67 @@
+name: Reel settimana 7-11 dic (temporaneo)
+on:
+  push:
+    branches: [reel-sett-1207]
+    paths: [".github/workflows/reel-sett-1207.yml", "tmp-reel/fai.txt"]
+permissions:
+  contents: write
+jobs:
+  dati:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dati annunci, foto, voci
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: |
+          pip install -q requests
+          mkdir -p tmp-reel/foto tmp-reel/voce
+          FASE=$(head -1 tmp-reel/fai.txt 2>/dev/null || echo dati)
+          echo "fase $FASE"
+          if [ "$FASE" = "dati" ]; then
+          python - <<'PY' > tmp-reel/log.txt 2>&1
+          import json, sys, requests, os
+          sys.path.insert(0, '.')
+          import cercocasa_social as c
+          ids = [6345,5715,6308,5587,5600,5419,5470,4966,4953,4954,5091,6266,6264,5726,5683,5714,5730,5684,5428,5380,5092,5635,5703]
+          out = {}
+          for i in ids:
+              try:
+                  a = c.leggi_annuncio(i); out[i] = a
+                  for n, f in enumerate(a['foto'][:(8 if i == 6345 else 3)]):
+                      ext = f.rsplit('.', 1)[-1]
+                      r = c.HTTP.get(f, timeout=60)
+                      open(f'tmp-reel/foto/{i}-{n}.{ext}', 'wb').write(r.content)
+                  print('ok', i, a['titolo'], a['prezzo'], a['mq'], a['locali'])
+              except Exception as e:
+                  print('errore', i, e)
+          json.dump(out, open('tmp-reel/dati.json', 'w'), ensure_ascii=False, indent=1)
+          k = os.environ.get('ELEVENLABS_KEY', '')
+          print('chiave presente:', bool(k))
+          if k:
+              h = {'xi-api-key': k}
+              for nome, url in [('voci', 'https://api.elevenlabs.io/v1/voices'), ('modelli', 'https://api.elevenlabs.io/v1/models'),
+                                ('abbonamento', 'https://api.elevenlabs.io/v1/user/subscription'),
+                                ('condivise', 'https://api.elevenlabs.io/v1/shared-voices?search=italian%20narrator&page_size=30&language=it')]:
+                  r = requests.get(url, headers=h, timeout=60)
+                  print(nome, r.status_code)
+                  open(f'tmp-reel/el-{nome}.json', 'w').write(r.text)
+          PY
+          fi
+          if [ "$FASE" = "voce" ]; then
+          python - <<'PY' > tmp-reel/log-voce.txt 2>&1
+          import json, os, requests
+          k = os.environ.get('ELEVENLABS_KEY', '')
+          cfg = json.load(open('tmp-reel/voce.json'))
+          for nome, testo in cfg['testi'].items():
+              r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['voice_id']}", timeout=180,
+                                headers={'xi-api-key': k, 'accept': 'audio/mpeg'},
+                                json={'text': testo, 'model_id': cfg['model_id'], 'language_code': 'it',
+                                      'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}})
+              print(nome, r.status_code, len(r.content), r.text[:300] if r.status_code != 200 else '')
+              if r.status_code == 200:
+                  open(f'tmp-reel/voce/{nome}.mp3', 'wb').write(r.content)
+          PY
+          fi
+          git config user.name cercocasa-bot; git config user.email bot@cercocasaumbria.it
+          git add -f tmp-reel && git commit -qm "dati per reel ($FASE)" && git push -q origin reel-sett-1207
