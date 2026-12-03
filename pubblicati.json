@@ -4324,6 +4324,115 @@
    "prezzo": "€ 33.750",
    "comune": "Spoleto",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6257"
+  },
+  {
+   "id": 6261,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T05:53",
+   "titolo": "Villa in Vendita Strada di Rosaro Terni",
+   "prezzo": "€ 350.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6261/copertina-dfba66b7ea.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6261",
+   "facebook_id": "1896122755134590",
+   "instagram_id": "18134967253840960"
+  },
+  {
+   "id": 6358,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T05:58",
+   "titolo": "Vendita attività di Tabaccheria con licenza storica (tabella merceologica n. 14)",
+   "prezzo": "€ 120.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6358/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6358",
+   "facebook_id": "4323495114460775",
+   "instagram_id": "17919029187501096"
+  },
+  {
+   "id": 5683,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T06:03",
+   "titolo": "Appartamento Affitto Ponte San Giovanni",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5683/copertina-b3e2738783.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5683",
+   "facebook_id": "3073094593040704",
+   "instagram_id": "17898496509621336"
+  },
+  {
+   "id": 6364,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T06:07",
+   "titolo": "Appartamento all’asta a Comune di Terni",
+   "prezzo": "€ 19.133",
+   "comune": "Comune di Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6364/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6364",
+   "facebook_id": "1166783922482530",
+   "instagram_id": "18101337209428610"
+  },
+  {
+   "id": 6345,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T06:12",
+   "titolo": "Rustico - casale all’asta a Marsciano, Frazione Villanova – 6 locali",
+   "prezzo": "€ 19.577",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6345/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6345",
+   "facebook_id": "1869732817274208",
+   "instagram_id": "18129882925889943"
+  },
+  {
+   "id": 5709,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-03T06:17",
+   "titolo": "Appartamento Vendita Zona Centro Terni",
+   "prezzo": "€ 65.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5709/copertina-102c95397d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5709",
+   "facebook_id": "2978758559189908",
+   "instagram_id": "18142889662649005"
+  },
+  {
+   "id": 6366,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b110b0c8cdaeb51746939d4",
+   "data": "2026-12-03T06:24:15",
+   "titolo": "Appartamento all’asta a Marsciano, Via Roma – piano 1, 4 locali",
+   "prezzo": "€ 35.640",
+   "comune": "Marsciano",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6366"
   }
  ],
  "versione": 7
