@@ -36,6 +36,7 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          ZERNIO_KEY: ${{ secrets.ZERNIO_KEY }}
         run: |
           ARG=""
           [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.prova }}" != "false" ] && ARG="--prova"

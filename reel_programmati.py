@@ -34,37 +34,80 @@ def pubblica_carosello(immagini, testo):
     return cs.attendi_e_pubblica_ig(ig, r.json()["id"], token)
 
 
+def pubblica_tiktok_ia(video, testo, ia):
+    """TikTok tramite Zernio; ia=True attiva l'etichetta 'contenuto generato con IA' di TikTok"""
+    originale = cs.HTTP.post
+    def post_ia(url, *a, **kw):
+        j = kw.get("json")
+        if ia and isinstance(j, dict) and "tiktokSettings" in j:
+            j["tiktokSettings"]["video_made_with_ai"] = True
+        return originale(url, *a, **kw)
+    cs.HTTP.post = post_ia
+    try:
+        return cs.pubblica_tiktok(video, testo)
+    finally:
+        cs.HTTP.post = originale
+
+
+def testo_tiktok(testo):
+    """descrizione piu' corta per TikTok: prime righe + sito + hashtag"""
+    righe = [r for r in testo.split("\n") if r.strip() and not r.startswith("📍")]
+    hashtag = [r for r in righe if r.startswith("#")]
+    corpo = [r for r in righe if not r.startswith("#")][:4]
+    if not any("cercocasaumbria.it" in r for r in corpo):
+        corpo.append("🏡 Tutti gli annunci: www.cercocasaumbria.it")
+    return ("\n".join(corpo) + "\n\n" + " ".join(hashtag))[:2000]
+
+
 prova = "--prova" in sys.argv
 voci = json.loads(CAL.read_text())
 oggi = date.today().isoformat()
 da_fare = [v for v in voci if not v.get("pubblicato") and v["data"] <= oggi]
-if not da_fare:
-    cs.log("Niente da pubblicare oggi")
-    sys.exit(0)
-v = da_fare[0]
-cs.log("Contenuto di oggi:", v.get("video") or v.get("titolo") or v.get("immagini", ["?"])[0])
-if prova:
-    if v.get("immagini"):
-        for img in v["immagini"]:
-            assert (CAL.parent / img).exists(), img
-        cs.log("PROVA: carosello di", len(v["immagini"]), "immagini, file presenti")
-    cs.log("PROVA: non pubblico")
-    sys.exit(0)
-if v.get("immagini"):
-    ris = pubblica_carosello(v["immagini"], v["testo"])
+# TikTok: solo i reel (non i caroselli), dal 3 dicembre in poi, uno al giorno
+da_tiktok = [v for v in voci if v.get("video") and not v.get("immagini") and not v.get("tiktok")
+             and "2026-12-03" <= v["data"] <= oggi]
+cambiato = False
+
+if da_fare:
+    v = da_fare[0]
+    cs.log("Instagram, contenuto di oggi:", v.get("video") or v.get("titolo"))
+    if prova:
+        cs.log("PROVA: non pubblico su Instagram")
+    else:
+        if v.get("immagini"):
+            ris = pubblica_carosello(v["immagini"], v["testo"])
+        else:
+            originale = cs.HTTP.post
+            def post_copertina(url, *a, **kw):
+                d = kw.get("data")
+                if isinstance(d, dict) and d.get("media_type") == "REELS":
+                    d["thumb_offset"] = str(v.get("copertina_ms", 1500))
+                return originale(url, *a, **kw)
+            cs.HTTP.post = post_copertina
+            try:
+                ris = cs.pubblica_instagram(str(CAL.parent / v["video"]), v["testo"])
+            finally:
+                cs.HTTP.post = originale
+        v["pubblicato"] = str(ris or "") or oggi
+        cambiato = True
+        cs.log("Instagram fatto:", ris)
 else:
-    # copertina: fotogramma a 1,5 s (non il primo, che può essere nero)
-    originale = cs.HTTP.post
-    def post_copertina(url, *a, **kw):
-        d = kw.get("data")
-        if isinstance(d, dict) and d.get("media_type") == "REELS":
-            d["thumb_offset"] = str(v.get("copertina_ms", 1500))
-        return originale(url, *a, **kw)
-    cs.HTTP.post = post_copertina
-    try:
-        ris = cs.pubblica_instagram(str(CAL.parent / v["video"]), v["testo"])
-    finally:
-        cs.HTTP.post = originale
-v["pubblicato"] = str(ris or "") or oggi
-CAL.write_text(json.dumps(voci, ensure_ascii=False, indent=2) + "\n")
-cs.log("Fatto:", ris)
+    cs.log("Instagram: niente da pubblicare oggi")
+
+if da_tiktok and os.environ.get("ZERNIO_KEY"):
+    t = da_tiktok[-1] if da_tiktok[-1]["data"] == oggi else da_tiktok[0]
+    ia = ("avatar" in t["video"]) or t["video"].startswith("annuncio-")
+    cs.log("TikTok:", t["video"], "etichetta IA" if ia else "")
+    if prova:
+        cs.log("PROVA: non pubblico su TikTok")
+    else:
+        try:
+            os.environ["TIKTOK_COPERTINA_MS"] = str(t.get("copertina_ms", 1500))
+            r = pubblica_tiktok_ia(str(CAL.parent / t["video"]), testo_tiktok(t["testo"]), ia)
+            t["tiktok"] = str(r or "ok"); cambiato = True
+            cs.log("TikTok fatto:", r)
+        except Exception as e:
+            cs.log("TikTok ERRORE:", e)
+
+if cambiato:
+    CAL.write_text(json.dumps(voci, ensure_ascii=False, indent=2) + "\n")
