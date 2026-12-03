@@ -1,0 +1,33 @@
+ok 6345 Rustico - casale all’asta a Marsciano, Frazione Villanova – 6 locali € 19.577 244 6
+ok 5715 Affitto Appartamento Via degli Oleandri Terni  55 
+ok 6308 Bilocale Affitto Borgo Rivo Terni  56 
+ok 5587 Bilocale Affitto a Cospea  45 
+ok 5600 Appartamento Arredato Affitto Zona Stazione  120 
+ok 5419 Affitto Appartamento Arredato Terni  65 
+ok 5470 Affitto Appartamento in Villa a Terni  140 
+10:32:56   sito non raggiungibile (HTTPError), riprovo tra 45 s
+10:33:42   sito non raggiungibile (HTTPError), riprovo tra 90 s
+10:35:13   sito non raggiungibile (HTTPError), riprovo tra 135 s
+errore 4966 404 Client Error: Not Found for url: https://www.cercocasaumbria.it/immobile.php?id=4966
+ok 4953 Affitto Bilocale Terni  45 
+ok 4954 Affitto Monolocale Via Farini Terni  30 
+ok 5091 Affitto Appartamento Terni  90 
+ok 6266 Affitto Appartamento Ponte della Pietra Perugia  60 
+ok 6264 Appartamento Affitto Zona XX Settembre Perugia  45 2
+ok 5726 Appartamento Affitto Residence Perugia  60 3
+ok 5683 Appartamento Affitto Ponte San Giovanni  101 
+ok 5714 Appartamento Affitto Zona Elce Perugia   
+ok 5730 Affitto Perugia Semicentro  130 4
+ok 5684 Appartamento Affitto Zona Monteluce Perugia  116 3
+ok 5428 Bilocale Affitto Via Pinturicchio  35 
+10:38:17   sito non raggiungibile (HTTPError), riprovo tra 45 s
+10:39:03   sito non raggiungibile (HTTPError), riprovo tra 90 s
+10:40:34   sito non raggiungibile (HTTPError), riprovo tra 135 s
+errore 5380 404 Client Error: Not Found for url: https://www.cercocasaumbria.it/immobile.php?id=5380
+10:42:51   sito non raggiungibile (HTTPError), riprovo tra 45 s
+10:43:37   sito non raggiungibile (HTTPError), riprovo tra 90 s
+10:45:08   sito non raggiungibile (HTTPError), riprovo tra 135 s
+errore 5092 404 Client Error: Not Found for url: https://www.cercocasaumbria.it/immobile.php?id=5092
+ok 5635 Ponte San Giovanni, Bilocale ARREDATO  50 2
+ok 5703 Appartamento ristrutturato 3 camere   4
+chiave presente: False
