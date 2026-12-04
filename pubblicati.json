@@ -4433,6 +4433,115 @@
    "prezzo": "€ 35.640",
    "comune": "Marsciano",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6366"
+  },
+  {
+   "id": 5614,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T05:53",
+   "titolo": "Zona Cospea",
+   "prezzo": "€ 89.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5614/copertina-229d26a20d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5614",
+   "facebook_id": "1628674568516558",
+   "instagram_id": "18122558960470524"
+  },
+  {
+   "id": 6317,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T05:58",
+   "titolo": "Appartamento Vendita Ponte Felcino Perugia",
+   "prezzo": "€ 97.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6317/copertina-512410fd25.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6317",
+   "facebook_id": "4192406034392790",
+   "instagram_id": "18185124520434152"
+  },
+  {
+   "id": 5678,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T06:02",
+   "titolo": "Appartamento I Affitto Zona Fontivegge",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5678/copertina-808f0df2e7.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5678",
+   "facebook_id": "1210963697921919",
+   "instagram_id": "18088994378333354"
+  },
+  {
+   "id": 4677,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T06:07",
+   "titolo": "Appartamento all’asta a Calvi dell'Umbria, Vocabolo San Silvestro – piano terra",
+   "prezzo": "€ 223.344",
+   "comune": "Calvi dell'Umbria",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4677/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4677",
+   "facebook_id": "29930344789883686",
+   "instagram_id": "18112355786261299"
+  },
+  {
+   "id": 6368,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T06:11",
+   "titolo": "Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali",
+   "prezzo": "€ 54.450",
+   "comune": "Nocera Umbra",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6368/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6368",
+   "facebook_id": "1930094145012175",
+   "instagram_id": "17995187571065454"
+  },
+  {
+   "id": 5725,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-04T06:16",
+   "titolo": "Vendita Appartamento Zona Cospea Terni",
+   "prezzo": "€ 114.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5725/copertina-b84514f8bc.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5725",
+   "facebook_id": "1497644115665632",
+   "instagram_id": "18140022643731777"
+  },
+  {
+   "id": 6368,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b125be34c036b0804a0f24e",
+   "data": "2026-12-04T06:21:27",
+   "titolo": "Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali",
+   "prezzo": "€ 54.450",
+   "comune": "Nocera Umbra",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6368"
   }
  ],
  "versione": 7
