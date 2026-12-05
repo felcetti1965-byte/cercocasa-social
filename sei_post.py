@@ -1391,8 +1391,18 @@ def main():
         if not da_fare:
             cs.log("I post di oggi sono già stati pubblicati.")
             return
+        # il sito deve rispondere: se non risponde mi fermo subito con errore,
+        # così il giro di recupero più tardi ci riprova (e GitHub segnala l'errore)
+        try:
+            cs.scarica_testo(cs.SITO + "/", tentativi=3)
+        except Exception as e:
+            cs.log("ERRORE: sito non raggiungibile, i post di oggi usciranno al prossimo giro:", e)
+            raise SystemExit(1)
         gia = {p.get("sei") for p in fatti_oggi}
         lista = [x for x in candidati(stato) if x[3] and (args.prova or x[0] not in gia)][:da_fare]
+        if not lista:
+            cs.log("ERRORE: nessun annuncio letto dal sito, riprovo al prossimo giro.")
+            raise SystemExit(1)
 
     apertura_breve()
     os.environ["TIKTOK_COPERTINA_MS"] = str(tempo_copertina())   # copertina TikTok = foto dell'annuncio, non la sigla

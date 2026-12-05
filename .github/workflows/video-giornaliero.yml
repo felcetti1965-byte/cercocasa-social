@@ -3,6 +3,11 @@ name: Video giornaliero Cercocasa
 on:
   schedule:
     - cron: "22 6 * * *"
+    # giri di recupero: se al mattino il sito non rispondeva, i post escono qui.
+    # Se i post di oggi sono già usciti, il giro finisce subito senza fare niente.
+    - cron: "22 9 * * *"
+    - cron: "22 12 * * *"
+    - cron: "22 15 * * *"
   workflow_dispatch:
     inputs:
       prova:
@@ -28,6 +33,11 @@ on:
 
 permissions:
   contents: write
+
+# un giro alla volta: il recupero aspetta che finisca quello in corso
+concurrency:
+  group: video-giornaliero
+  cancel-in-progress: false
 
 jobs:
   video:
@@ -123,5 +133,7 @@ jobs:
           git add pubblicati.json
           [ -f tiktok-descrizioni.md ] && git add tiktok-descrizioni.md || true
           [ -f tiktok-token.enc ] && git add tiktok-token.enc || true
-          git diff --cached --quiet || git commit -m "Pubblicato video del $(date +%F)"
+          git diff --cached --quiet && exit 0
+          git commit -m "Pubblicato video del $(date +%F)"
+          git pull -q --rebase
           git push
