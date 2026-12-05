@@ -4542,6 +4542,115 @@
    "prezzo": "€ 54.450",
    "comune": "Nocera Umbra",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6368"
+  },
+  {
+   "id": 5688,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:29",
+   "titolo": "Vendita Bilocale Valnerina",
+   "prezzo": "€ 59.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5688/copertina-def2feb2cf.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5688",
+   "facebook_id": "1203407955683873",
+   "instagram_id": "18148780612596696"
+  },
+  {
+   "id": 6281,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:34",
+   "titolo": "Vendita Appartamento Ponte San Giovanni Perugia",
+   "prezzo": "€ 85.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6281/copertina-9b40d0de20.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6281",
+   "facebook_id": "1681031653513695",
+   "instagram_id": "17997472044069118"
+  },
+  {
+   "id": 6265,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:39",
+   "titolo": "Affito Monolocale Mansardato Strozzacapponi Perugia",
+   "prezzo": "€ 330/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6265/copertina-7cdc146754.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6265",
+   "facebook_id": "2100771540570272",
+   "instagram_id": "18118056095520679"
+  },
+  {
+   "id": 4669,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:43",
+   "titolo": "Immobile all’asta ad Acquasparta, Frazione Casigliano Campagna",
+   "prezzo": "€ 274.500",
+   "comune": "Acquasparta",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4669/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4669",
+   "facebook_id": "1609683501065366",
+   "instagram_id": "17975240694191608"
+  },
+  {
+   "id": 6355,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:48",
+   "titolo": "Casa indipendente all’asta a Sellano, Località Le Terne – 6 locali",
+   "prezzo": "€ 27.750",
+   "comune": "Sellano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6355/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6355",
+   "facebook_id": "3555567241283528",
+   "instagram_id": "17897549745437719"
+  },
+  {
+   "id": 5733,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-05T11:52",
+   "titolo": "Terni – Ampio Appartamento con Garage e Camino",
+   "prezzo": "€ 119.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5733/copertina-65f6be2a85.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5733",
+   "facebook_id": "2474829339988032",
+   "instagram_id": "18082739270427467"
+  },
+  {
+   "id": 6345,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b13fc346578a2ad7ae59b9c",
+   "data": "2026-12-05T11:57:43",
+   "titolo": "Rustico - casale all’asta a Marsciano, Frazione Villanova – 6 locali",
+   "prezzo": "",
+   "comune": "Marsciano",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6345"
   }
  ],
  "versione": 7
