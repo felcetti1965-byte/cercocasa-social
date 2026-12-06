@@ -4651,6 +4651,113 @@
    "prezzo": "",
    "comune": "Marsciano",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6345"
+  },
+  {
+   "id": 6260,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook"
+   ],
+   "data": "2026-12-06T05:50",
+   "titolo": "Vendita Appartamento in Centro Terni",
+   "prezzo": "€ 50.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6260/copertina-6a2c1ac760.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6260",
+   "facebook_id": "1736809927949131"
+  },
+  {
+   "id": 5736,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-06T05:56",
+   "titolo": "Appartamento in Vendita Pieve di Campo",
+   "prezzo": "€ 82.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5736/copertina-0e231c8493.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5736",
+   "facebook_id": "1169244736035616",
+   "instagram_id": "17927945688450933"
+  },
+  {
+   "id": 5735,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-06T06:01",
+   "titolo": "Stanza in Affitto",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5735/copertina-6b0264c1f1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5735",
+   "facebook_id": "1832931751159402",
+   "instagram_id": "18167574136498238"
+  },
+  {
+   "id": 4664,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-06T06:06",
+   "titolo": "Magazzino all’asta a Terni, Quartiere Borgo Rivo, Via del Rivo – seminterrato",
+   "prezzo": "€ 16.975",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4664/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4664",
+   "facebook_id": "1167659232897546",
+   "instagram_id": "17895228069455641"
+  },
+  {
+   "id": 5224,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-06T06:12",
+   "titolo": "Casa indipendente all’asta a Spoleto, Frazione Santa Croce – 6 locali",
+   "prezzo": "€ 98.250",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5224/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5224",
+   "facebook_id": "1472131848337658",
+   "instagram_id": "17918085267475977"
+  },
+  {
+   "id": 5630,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-06T06:17",
+   "titolo": "Bilocale Vendita Borgo Bovio",
+   "prezzo": "€ 45.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5630/copertina-a1b2297f73.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5630",
+   "facebook_id": "2388741271912176",
+   "instagram_id": "18134697574838379"
+  },
+  {
+   "id": 6324,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b150103e9617c83be3082ec",
+   "data": "2026-12-06T06:30:30",
+   "titolo": "Terni - Appartamento Ristrutturato",
+   "prezzo": "€ 170.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6324"
   }
  ],
  "versione": 7
