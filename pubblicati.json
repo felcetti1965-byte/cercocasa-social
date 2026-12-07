@@ -4758,6 +4758,115 @@
    "prezzo": "€ 170.000",
    "comune": "Terni",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6324"
+  },
+  {
+   "id": 6405,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:30",
+   "titolo": "Appartamento Vendita Campomicciolo Terni",
+   "prezzo": "€ 89.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6405/copertina-348c912295.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6405",
+   "facebook_id": "2224956124723594",
+   "instagram_id": "18196762135404964"
+  },
+  {
+   "id": 6386,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:35",
+   "titolo": "Vendita Appartamento Via della Concordia",
+   "prezzo": "€ 128.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6386/copertina-6836b47925.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6386",
+   "facebook_id": "4661450420801893",
+   "instagram_id": "18104994383392038"
+  },
+  {
+   "id": 6396,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:39",
+   "titolo": "Affitto Appartamento Villa Pitignano",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6396/copertina-ebf20ee87c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6396",
+   "facebook_id": "1428647902683093",
+   "instagram_id": "18211879243375245"
+  },
+  {
+   "id": 4668,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:44",
+   "titolo": "Locale commerciale all’asta a Terni, quartiere San Giovanni, Via Montanara, 20 e 40 – piano terra",
+   "prezzo": "€ 14.963",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4668/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4668",
+   "facebook_id": "3404033903320045",
+   "instagram_id": "18131461951897849"
+  },
+  {
+   "id": 5225,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:48",
+   "titolo": "Casa indipendente all’asta a Spoleto, Frazione Montebibico – piano terra, 10 locali",
+   "prezzo": "€ 78.030",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5225/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5225",
+   "facebook_id": "889863224217343",
+   "instagram_id": "18141517240638327"
+  },
+  {
+   "id": 6403,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-07T16:53",
+   "titolo": "Appartamento Vendita Via Rossini",
+   "prezzo": "€ 140.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6403/copertina-764aa7b86d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6403",
+   "facebook_id": "4527547724153174",
+   "instagram_id": "17982661785423889"
+  },
+  {
+   "id": 6323,
+   "tt": "vendita-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b16e6b709268b77b9624e15",
+   "data": "2026-12-07T17:02:51",
+   "titolo": "Appartamento in vendita",
+   "prezzo": "€ 153.000",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6323"
   }
  ],
  "versione": 7

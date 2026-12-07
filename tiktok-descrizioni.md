@@ -1,13 +1,13 @@
-# TikTok del 06/12/2026
+# TikTok del 07/12/2026
 
-## Vendita Terni
+## Vendita Perugia
 
 ```
-🏠 Terni - Appartamento Ristrutturato
-🏠 Nuova in vendita a Terni: € 170.000
-6 locali · 2 bagni · 143 m²
-Annuncio di AGENZIA VALORE IMMOBILIARE
+🏠 Appartamento in vendita
+🏠 Nuova in vendita a Perugia: € 153.000
+5 locali · 2 bagni · 136 m²
+Annuncio di SINERGIE IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6324) · link in bio
-#terni #umbria #casainvendita #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6323) · link in bio
+#perugia #umbria #casainvendita #case #immobiliare
 ```
