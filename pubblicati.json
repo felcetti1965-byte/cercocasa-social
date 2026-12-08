@@ -4867,6 +4867,115 @@
    "prezzo": "€ 153.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6323"
+  },
+  {
+   "id": 6411,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:33",
+   "titolo": "Appartamento Vendita Via Campania Terni",
+   "prezzo": "€ 109.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6411/copertina-bedfbbd4d8.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6411",
+   "facebook_id": "1662066475719928",
+   "instagram_id": "17977863591191377"
+  },
+  {
+   "id": 6410,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:38",
+   "titolo": "Vendita Appartamento Uso Investimento",
+   "prezzo": "€ 88.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6410/copertina-0149300bd5.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6410",
+   "facebook_id": "2348582845977472",
+   "instagram_id": "18007563282001134"
+  },
+  {
+   "id": 6407,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:43",
+   "titolo": "Affitto Bilocale Corso Garibaldi Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6407/copertina-f5d78bd1c2.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6407",
+   "facebook_id": "2942815659434132",
+   "instagram_id": "18083037617718075"
+  },
+  {
+   "id": 4666,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:47",
+   "titolo": "Locale commerciale all’asta a Orvieto, Via Malabranca – piano terra",
+   "prezzo": "€ 109.388",
+   "comune": "Orvieto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4666/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4666",
+   "facebook_id": "1320730580483789",
+   "instagram_id": "18132888982841976"
+  },
+  {
+   "id": 5231,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:52",
+   "titolo": "Villa all’asta a Spoleto, Località Arezzola – 11 locali",
+   "prezzo": "€ 430.500",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5231/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5231",
+   "facebook_id": "2178175602827307",
+   "instagram_id": "18092014319703548"
+  },
+  {
+   "id": 6406,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-08T02:56",
+   "titolo": "Porzione di Casa Via Magenta Terni",
+   "prezzo": "€ 330.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6406/copertina-1812a1688c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6406",
+   "facebook_id": "2070350470349536",
+   "instagram_id": "18037900508674479"
+  },
+  {
+   "id": 6372,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b1773f8bcb9d2d6252d9461",
+   "data": "2026-12-08T03:05:31",
+   "titolo": "Ponte San Giovanni, Bilocale ARREDATO",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6372"
   }
  ],
  "versione": 7
