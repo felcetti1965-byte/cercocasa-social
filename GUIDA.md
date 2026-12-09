@@ -126,3 +126,5 @@ Pubblica ogni mattina verso le 8 (ora italiana). Per cambiarlo, modifica la riga
 - Workflow `caroselli-giorno.yml`, programma `caroselli_giorno.py`, contenuti in `caroselli-giorno/` (cartella con le jpg 1080x1350, video .mp4, `calendario.json`).
 - Ogni social si segna a parte nel calendario (`instagram`, `facebook`, `tiktok`): se uno fallisce, il giro dopo riprova solo quello.
 - Prova senza pubblicare: Actions → Caroselli del giorno → Run workflow con "Solo prova".
+- Calendario pronto fino al 15/01/2027 (37 caroselli). Come farne di nuovi: `caroselli-giorno/strumenti/LEGGIMI.md`.
+- Testi dei reel con l'avatar fino a metà gennaio: `reel-programmati/testi-avatar-dicembre-gennaio.md`.

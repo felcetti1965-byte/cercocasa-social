@@ -1,0 +1,71 @@
+# Reel con l'avatar di Alvaro: dicembre 2026 e gennaio 2027
+
+Ogni testo dura 25-30 secondi letto con calma. Si incolla in HeyGen, si genera il video 9:16
+e si mette in reel-programmati/ con il nome indicato. Poi si aggiungono sottotitoli e logo con
+stile_reel_avatar.py e una riga in calendario.json (didascalia con "🎥 Video realizzato con l'avatar IA di Alvaro.").
+Ogni reel riprende il carosello della stessa settimana, così chi vede uno trova l'altro.
+
+---
+
+## 7. Caparra (uscita 18/12) · reel-avatar-7-caparra.mp4
+Stai per firmare il preliminare? Guarda una parola: caparra confirmatoria o penitenziale.
+Con la confirmatoria, se ti tiri indietro tu, la perdi. Se si tira indietro il venditore, ti restituisce il doppio.
+Con la penitenziale paghi quella cifra e sei libero di uscire.
+Leggi bene prima di firmare. E se hai un dubbio, chiedi al notaio.
+Io sono Alvaro, ci vediamo su Cercocasa Umbria.
+
+## 8. Casa per le vacanze (uscita 20/12) · reel-avatar-8-seconda-casa.mp4
+Sogni una casa in Umbria per le vacanze? Prima fai questo conto.
+Sulla seconda casa il registro passa dal 2 al 9 per cento del valore catastale.
+Con una rendita di 500 euro paghi circa 5.300 euro di imposte, invece di 1.255.
+Chiedi la visura catastale prima di fare l'offerta.
+Le case vacanza le trovi su cercocasaumbria.it.
+
+## 9. Auguri e piano 2027 (uscita 23/12) · reel-avatar-9-auguri.mp4
+Ciao, sono Alvaro di Cercocasa Umbria. Ti faccio gli auguri con un consiglio.
+Se nel 2027 vuoi comprare casa, a gennaio fai due cose: calcola la rata che puoi pagare,
+circa un terzo dello stipendio, e chiedi una prevalutazione del mutuo.
+Poi scegli due zone e attiva gli avvisi gratuiti sul sito.
+Buon Natale, e scrivimi quando vuoi.
+
+## 10. Il 2026 delle case (uscita 30/12) · reel-avatar-10-bilancio.mp4
+Com'è andato il 2026 delle case in Umbria?
+A Perugia i prezzi di vendita sono saliti di oltre il 7 per cento in un anno.
+A Terni sono scesi di circa l'1 e mezzo, mentre gli affitti salgono.
+Tradotto: a Terni, se hai l'anticipo, comprare può costarti meno che stare in affitto.
+Dati Immobiliare.it di novembre. Buon anno da Cercocasa Umbria.
+
+## 11. L'anticipo (uscita 2/1) · reel-avatar-11-anticipo.mp4
+Il tuo obiettivo del 2027 è la casa? Parti dall'anticipo.
+La banca di solito copre l'80 per cento del prezzo. Su una casa da 100.000 euro ti servono 20.000 euro.
+Mettendo da parte 417 euro al mese li hai in 4 anni.
+Il trucco: un bonifico automatico il giorno dello stipendio, su un conto che non tocchi.
+Le case sotto i 100.000 euro le trovi su cercocasaumbria.it.
+
+## 12. Aste (uscita 5/1) · reel-avatar-12-aste-perizia.mp4
+Hai visto una casa all'asta a un prezzo bassissimo? Prima di offrire, leggi la perizia.
+Dentro trovi lo stato della casa, eventuali abusi e chi ci vive.
+Poi prenota la visita con il custode: è gratis.
+E tieni da parte un margine per le spese di condominio arretrate e i lavori.
+Le aste della settimana in Umbria le trovi su Cercocasa.
+
+## 13. Proprietari e canone concordato (uscita 8/1) · reel-avatar-13-concordato.mp4
+Hai una casa da affittare a Perugia? Guarda il canone concordato.
+Oggi, su un affitto da 600 euro al mese, con la cedolare al 10 per cento paghi 720 euro l'anno invece di 1.512.
+E la Manovra 2027 propone di scendere ancora, al 5 per cento.
+Per il contratto ti aiuta UPPI, a Ponte San Giovanni, al 349 846 0761.
+Io sono Alvaro, ci vediamo su Cercocasa Umbria.
+
+## 14. Durata del mutuo (uscita 11/1) · reel-avatar-14-durata.mp4
+Mutuo a 20 o a 30 anni? Guarda cosa cambia su 120.000 euro al 3,3 per cento.
+A 30 anni paghi 158 euro in meno al mese.
+Ma alla fine dai alla banca circa 25.000 euro di interessi in più.
+Se scegli 30 anni, rimborsa una parte prima quando puoi: sul mutuo prima casa non paghi penali.
+Esempio indicativo: decide la banca.
+
+## 15. La visita (uscita 14/1) · reel-avatar-15-visita.mp4
+Vai a vedere una casa? Fai tre cose che nelle foto non vedi.
+Guarda gli angoli dei soffitti: le macchie di muffa si vedono lì.
+Apri i rubinetti e controlla la pressione dell'acqua.
+E torna una seconda volta di sera, per sentire i rumori.
+Altri consigli ogni sera su Cercocasa Umbria.
