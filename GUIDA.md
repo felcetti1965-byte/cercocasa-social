@@ -120,3 +120,9 @@ Pubblica ogni mattina verso le 8 (ora italiana). Per cambiarlo, modifica la riga
 - Consigli e borghi si modificano nei file `strategia/consigli.json` e `strategia/borghi.json`. Foto dei borghi: metterle in `strategia/foto/` e scriverne i nomi nel campo `foto`.
 - Reel in collaborazione: in `agenzie_rivista.json` aggiungi all'agenzia `"instagram": "nomeprofilo"`; il giovedì viene invitata come collaboratore (deve accettare).
 - Memoria dei post usciti: `strategia.json`. Prova senza pubblicare: Actions → Post del pomeriggio → Run workflow con "Solo prova"; il video finisce nel ramo `prova-strategia`.
+
+## Caroselli del giorno (dal 10/12/2026)
+- Un carosello di consigli al giorno alle 20:07 (riserva 21:37), su Instagram (carosello), Facebook (post con più foto) e TikTok (video a scorrimento 9:16 via Zernio). Stile preso da Immobiliare.it Mutui: domanda sui soldi, numeri veri, "Commenta PAROLA".
+- Workflow `caroselli-giorno.yml`, programma `caroselli_giorno.py`, contenuti in `caroselli-giorno/` (cartella con le jpg 1080x1350, video .mp4, `calendario.json`).
+- Ogni social si segna a parte nel calendario (`instagram`, `facebook`, `tiktok`): se uno fallisce, il giro dopo riprova solo quello.
+- Prova senza pubblicare: Actions → Caroselli del giorno → Run workflow con "Solo prova".

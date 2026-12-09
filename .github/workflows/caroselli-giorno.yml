@@ -1,0 +1,47 @@
+name: Caroselli del giorno (consigli su Instagram, Facebook e TikTok)
+
+# Pubblica un carosello di consigli al giorno alle 20:07 italiane, da caroselli-giorno/calendario.json.
+# Per aggiungerne uno: metti le immagini jpg 1080x1350 in caroselli-giorno/<nome>/, il video 9:16 per TikTok
+# e una riga nel calendario. Le riserve non ripubblicano: ogni social viene segnato quando esce.
+on:
+  schedule:
+    - cron: "7 19 * * *"
+    - cron: "37 20 * * *"
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Solo prova (non pubblica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: caroselli-giorno
+  cancel-in-progress: false
+
+jobs:
+  carosello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa programmi
+        run: pip install -q requests Pillow cryptography
+      - name: Pubblica il carosello del giorno
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          ZERNIO_KEY: ${{ secrets.ZERNIO_KEY }}
+        run: |
+          ARG=""
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.prova }}" != "false" ] && ARG="--prova"
+          python caroselli_giorno.py $ARG
+      - name: Ricorda i caroselli usciti
+        run: |
+          git config user.name "cercocasa-bot"; git config user.email "bot@cercocasaumbria.it"
+          git add caroselli-giorno/calendario.json
+          git diff --cached --quiet || git commit -m "Carosello del giorno $(date +%F)"
+          git pull -q --rebase && git push
