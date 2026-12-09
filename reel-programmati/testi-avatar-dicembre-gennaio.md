@@ -5,6 +5,11 @@ e si mette in reel-programmati/ con il nome indicato. Poi si aggiungono sottotit
 stile_reel_avatar.py e una riga in calendario.json (didascalia con "🎥 Video realizzato con l'avatar IA di Alvaro.").
 Ogni reel riprende il carosello della stessa settimana, così chi vede uno trova l'altro.
 
+
+**Abiti dell'avatar (richiesta di Alvaro, 9/12/2026):** ora è inverno, quindi nei nuovi video niente giacca leggera.
+Creare in HeyGen nuovi look invernali e alternarli: cappotto, giacca pesante, maglione pesante.
+I look attuali sono solo tre (giacca chiara, giacca blu, maglione blu). Servono il browser sul computer di Alvaro e il suo account HeyGen.
+
 ---
 
 ## 7. Caparra (uscita 18/12) · reel-avatar-7-caparra.mp4
