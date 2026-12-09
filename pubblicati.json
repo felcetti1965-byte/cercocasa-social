@@ -4976,6 +4976,115 @@
    "prezzo": "",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6372"
+  },
+  {
+   "id": 6402,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T01:37",
+   "titolo": "Appartameto in Vendita Via Murri",
+   "prezzo": "€ 99.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6402/copertina-9d73a61e8f.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6402",
+   "facebook_id": "4137263786572984",
+   "instagram_id": "18120967769022857"
+  },
+  {
+   "id": 6424,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T01:42",
+   "titolo": "Diego",
+   "prezzo": "€ 59.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6424/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6424",
+   "facebook_id": "1528790092488914",
+   "instagram_id": "18039645116905696"
+  },
+  {
+   "id": 6391,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T01:47",
+   "titolo": "Affitto Ufficio Centro Storico Perugia",
+   "prezzo": "€ 3.500/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6391/copertina-eb2e139d56.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6391",
+   "facebook_id": "1462066083662631",
+   "instagram_id": "18133099153905144"
+  },
+  {
+   "id": 4672,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T01:51",
+   "titolo": "Ufficio all’asta ad Acquasparta, Frazione Casigliano Campagna, Frazione Casigliano Campagna – piano 1, 15 locali",
+   "prezzo": "€ 234.375",
+   "comune": "Acquasparta",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4672/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4672",
+   "facebook_id": "2706407133208570",
+   "instagram_id": "18172143130468752"
+  },
+  {
+   "id": 6420,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T01:56",
+   "titolo": "Appartamento all’asta a Nocera Umbra, Località Casa Vinciarelli – piano 3, 3 locali",
+   "prezzo": "€ 17.200",
+   "comune": "Nocera Umbra",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6420/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6420",
+   "facebook_id": "2341208346724389",
+   "instagram_id": "18239858767322412"
+  },
+  {
+   "id": 6401,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-09T02:00",
+   "titolo": "Appartamento Vendita Vicino Ospedale",
+   "prezzo": "€ 149.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6401/copertina-51691f1171.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6401",
+   "facebook_id": "1136067909187077",
+   "instagram_id": "18168854575498055"
+  },
+  {
+   "id": 6420,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b18b7b5394e1093bc429757",
+   "data": "2026-12-09T02:06:48",
+   "titolo": "Appartamento all’asta a Nocera Umbra, Località Casa Vinciarelli – piano 3, 3 locali",
+   "prezzo": "€ 17.200",
+   "comune": "Nocera Umbra",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6420"
   }
  ],
  "versione": 7
