@@ -5085,6 +5085,115 @@
    "prezzo": "€ 17.200",
    "comune": "Nocera Umbra",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6420"
+  },
+  {
+   "id": 6432,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:25",
+   "titolo": "Appartamento Via Pacifici Terni",
+   "prezzo": "€ 110.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6432/copertina-153a12f60b.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6432",
+   "facebook_id": "1698915828688231",
+   "instagram_id": "18094221551309838"
+  },
+  {
+   "id": 6409,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:29",
+   "titolo": "Appartamento in Vendita Montebello Perugia",
+   "prezzo": "€ 178.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6409/copertina-0ab3e3bdce.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6409",
+   "facebook_id": "1859541485249215",
+   "instagram_id": "18153352399485361"
+  },
+  {
+   "id": 6441,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:34",
+   "titolo": "Appartamento in villa in affitto Monteluce Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6441/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6441",
+   "facebook_id": "1641410791116517",
+   "instagram_id": "17961627069270142"
+  },
+  {
+   "id": 4670,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:38",
+   "titolo": "Magazzino all’asta ad Acquasparta, Frazione Casigliano Campagna, Frazione Casigliano Campagna",
+   "prezzo": "€ 220.200",
+   "comune": "Acquasparta",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4670/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4670",
+   "facebook_id": "2419060832187671",
+   "instagram_id": "18654935080055149"
+  },
+  {
+   "id": 6423,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:43",
+   "titolo": "Villa all’asta a Trevi, Via Monte Bianco – 16 locali",
+   "prezzo": "€ 310.381",
+   "comune": "Trevi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6423/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6423",
+   "facebook_id": "1889997872002043",
+   "instagram_id": "18135879104483882"
+  },
+  {
+   "id": 6400,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-10T00:47",
+   "titolo": "Vendita Villa Strada Santa Giusta Terni",
+   "prezzo": "€ 236.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6400/copertina-4945c5140c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6400",
+   "facebook_id": "1480828207556027",
+   "instagram_id": "18235124116335274"
+  },
+  {
+   "id": 6423,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b19f80eaec037ef61597a68",
+   "data": "2026-12-10T00:53:37",
+   "titolo": "Villa all’asta a Trevi, Via Monte Bianco – 16 locali",
+   "prezzo": "€ 310.381",
+   "comune": "Trevi",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6423"
   }
  ],
  "versione": 7

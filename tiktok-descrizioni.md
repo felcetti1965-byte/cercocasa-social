@@ -1,13 +1,13 @@
-# TikTok del 09/12/2026
+# TikTok del 10/12/2026
 
 ## Asta Perugia
 
 ```
-🏠 Appartamento all’asta a Nocera Umbra, Località Casa Vinciarelli – piano 3, 3 locali
-⚖️ All'asta a Nocera Umbra: si parte € 17.200!
-3 locali · 97 m²
+🏠 Villa all’asta a Trevi, Via Monte Bianco – 16 locali
+⚖️ All'asta a Trevi: si parte € 310.381!
+16 locali · 404 m²
 Annuncio di AFFARI IN ASTA TERNI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6420) · link in bio
-#noceraumbra #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6423) · link in bio
+#trevi #umbria #asteimmobiliari #perugia #case
 ```
