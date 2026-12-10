@@ -1,0 +1,23 @@
+name: Reel settimana 14-21 dic (temporaneo)
+on:
+  push:
+    branches: [reel-sett-1214]
+    paths: ["tmp-reel/fai.txt"]
+permissions:
+  contents: write
+jobs:
+  dati:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dati annunci, foto, voci
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: |
+          pip install -q requests Pillow
+          mkdir -p tmp-reel/foto tmp-reel/voce
+          FASE=$(head -1 tmp-reel/fai.txt)
+          python tmp-reel/$FASE.py > tmp-reel/log-$FASE.txt 2>&1 || true
+          git config user.name cercocasa-bot; git config user.email bot@cercocasaumbria.it
+          git add -f tmp-reel && git commit -qm "dati per reel ($FASE)" && git push -q origin HEAD:reel-sett-1214
