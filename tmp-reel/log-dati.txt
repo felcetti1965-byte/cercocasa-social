@@ -1,0 +1,16 @@
+chiave presente: False
+ok 6420 Appartamento all’asta a Nocera Umbra, Località Casa Vinciarelli – piano 3, 3 locali € 17.200 97 3 21
+ok 6355 Casa indipendente all’asta a Sellano, Località Le Terne – 6 locali € 27.750 152 6 20
+ok 6368 Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali € 54.450 127 5 20
+ok 6366 Appartamento all’asta a Marsciano, Via Roma – piano 1, 4 locali € 35.640 74 4 23
+ok 5225 Casa indipendente all’asta a Spoleto, Frazione Montebibico – piano terra, 10 locali € 78.030 247 10 18
+ok 5224 Casa indipendente all’asta a Spoleto, Frazione Santa Croce – 6 locali € 98.250 140 6 32
+ok 5219 Appartamento all’asta a Spoleto, Frazione Beroide, Via Ponte Basso – 6 locali € 54.675 134 6 17
+ok 6364 Appartamento all’asta a Comune di Terni € 19.133 79 3 1
+ok 6405 Appartamento Vendita Campomicciolo Terni € 89.000 100 5 11
+ok 5614 Zona Cospea € 89.000   23
+ok 6410 Vendita Appartamento Uso Investimento € 88.000 60 4 4
+ok 6281 Vendita Appartamento Ponte San Giovanni Perugia € 85.000 60 3 11
+ok 6317 Appartamento Vendita Ponte Felcino Perugia € 97.000 100 4 3
+ok 5736 Appartamento in Vendita Pieve di Campo € 82.000 75  12
+ok 5623 Vendita Appartamento Abitabile da Subito Terni € 85.000 95  8
