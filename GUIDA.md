@@ -128,3 +128,9 @@ Pubblica ogni mattina verso le 8 (ora italiana). Per cambiarlo, modifica la riga
 - Prova senza pubblicare: Actions → Caroselli del giorno → Run workflow con "Solo prova".
 - Calendario pronto fino al 15/01/2027 (37 caroselli). Come farne di nuovi: `caroselli-giorno/strumenti/LEGGIMI.md`.
 - Testi dei reel con l'avatar fino a metà gennaio: `reel-programmati/testi-avatar-dicembre-gennaio.md`.
+
+## Annunci con Alvaro in stile presentatore (dall'11/12/2026)
+- Approvato da Alvaro l'11/12: d'ora in poi gli annunci con Alvaro escono così. Alvaro scontornato davanti a una parete chiara, alternato alle foto a tutto schermo; all'inizio un segnaposto con la zona; schede grandi con metri, prezzo e sito; sottotitoli; chiusura Cercocasa.
+- Programma: `reel-programmati/reel_presentatore.py ID` (parte da `annuncio-ID.mp4` e dalle foto in `caroselli/ID/`). Le frasi da tenere, la zona, la parete e le inquadrature di ogni annuncio sono nel `CONFIG` in cima al file. Serve il modello di scontorno RVM (link nel file).
+- Ogni reel ha una parete, un'inquadratura e una musica diverse, per non sembrare sempre uguali. Abiti e gesti nuovi si ottengono solo con video nuovi da HeyGen (look invernali: cappotto, giacca pesante, maglione pesante).
+- **Pronuncia "cercocasaumbria"**: in diversi video HeyGen l'accento cade sulla i ("umbrìa"). Il programma usa sempre la frase del sito presa dal reel 5564, che ha l'accento giusto (Ùmbria). Nei testi per HeyGen scrivere "Cercocasa Ùmbria punto it" e riascoltare prima di montare.
