@@ -132,6 +132,11 @@ Caparra - tablet, Seconda casa - tablet, Auguri - tablet, Bilancio 2026 - tablet
 Concordato - tablet, Mutuo durata - tablet, Visita casa - tablet. Montato finora solo la caparra (approvato da Alvaro: "perfetto"), già in calendario per il 27/12 senza blocco.
 Download: con il Chrome di Alvaro scende il primo file in Download, i successivi li blocca ("download multipli"): serve "Consenti" su app.heygen.com.
 
+**Abiti diversi (Alvaro, 11/12 sera: "tutti uguali, mi prendono in giro"):** mai due video di fila con lo stesso look.
+Look nuovi: "Professional in cream turtleneck" (maglione panna + agenda), "Friendly real estate agent" (piumino verde + chiavi; dopo lo scontorno sembra blu scuro).
+Dicembre approvato: 23/12 auguri (maglione), 26/12 seconda casa (piumino), 27/12 caparra (tablet).
+In attesa, da rifare con abiti diversi dal 1/1/2027 (20 crediti al mese = circa 2 video): bilancio, anticipo, aste, concordato, mutuo, visita.
+
 **Annunci in stile presentatore (richiesta 11/12):** stesse figure, abiti diversi, cartellina o piantine in mano.
 Nuovi look: "Professional architect with floor plans" (abito grigio, cartellina con planimetria) e
 "Architect with blueprints" (cappotto cammello, rotolo di piantine e planimetria).
