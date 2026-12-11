@@ -95,3 +95,22 @@ Gesti: Avatar 6, stile diverso per ogni video. Nel testo scritto "Cercocasa Ùmb
 
 Da fare: scaricarli (1080p, ~70 MB l'uno) sul computer di Alvaro e copiarli qui (files2.heygen.ai è bloccato dal container),
 controllare la pronuncia di "Ùmbria", scontornare e montare (sottotitoli, logo, chiusura), poi aggiungerli in calendario.json.
+
+### Aggiornamento 11/12 pomeriggio: video RIFATTI senza cantilena (usare questi)
+Alvaro: "parlo troppo lento e una cantilena". Rifatti tutti e 9 con: voce di Alvaro su motore **ElevenLabs v4** (ora predefinito in HeyGen),
+velocità **Più veloce**, Gesti **Nessuno stile · Forte** (niente toni emotivi), frasi più corte.
+
+| N. | Video HeyGen nuovo | Look |
+|---|---|---|
+| 7 caparra | 9d84f853847046c2a7eb04ce9aa15168 | cappotto |
+| 8 seconda casa | 1a10b1dafce84493b087327971cdb784 | piumino |
+| 9 auguri | 619c68c8169a4c23b03b9d4f55815a31 | maglione |
+| 10 bilancio | a1437823629f4bf3bfbcb12fbec2209f | cappotto |
+| 11 anticipo | cfa7d9b4f362464d8a663069a8cc397b | piumino |
+| 12 aste | 7faf218d63a446aa9dc60e539813762e | maglione |
+| 13 concordato | 1b55337d887d4d3fb94ec010d71235a9 | cappotto |
+| 14 durata | f6d5d699a2f34b73bb29a8ea8c1d48f7 | piumino |
+| 15 visita | 7b9d94f554b54cc3b4441ace4148ec50 | maglione |
+
+I file scaricati vanno in E:\post per cercocasa\posto video dicembre 2026\dicembre gennaio (cartella già autorizzata).
+Montaggio: reel-programmati/monta_avatar.py video.mp4 testo.txt uscita.mp4 R,G,B
