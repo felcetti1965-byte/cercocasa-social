@@ -21,7 +21,7 @@ G = QUI + '../grafica/'
 W, H, FPS = 1080, 1920, 30
 ORO = (219, 156, 18); GIALLO = (255, 196, 61)
 FP = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
-SITO = ('annuncio-5564.mp4', 49.50, 52.95)          # "Foto e contatti su cercocasaumbria.it" detto bene
+SITO = ('annuncio-5564-v1.mp4', 49.50, 52.95)          # "Foto e contatti su cercocasaumbria.it" detto bene
 
 # righe: (inizio, fine) di ogni frase da tenere, nel video originale; testo = sottotitolo (*parola* = in giallo)
 CONFIG = {
@@ -59,16 +59,31 @@ CONFIG = {
    schede=[(2, '350 m²', 'di giardino privato'), (6, '€ 450.000', 'Assisi (PG)')],
    codice=(46.077, 48.721, '5486')),
  '5564': dict(citta='CORCIANO', sotto='San Mariano · Perugia', luogo='San Mariano di Corciano (PG)', prezzo='€ 440.000',
-   parete=(236, 232, 224), zoom=[1.85, 1.6], spost=0, musica='jonasblakewood-ambient-corporate-ambient-corporate-music-593999.mp3',
-   righe=[(1.115, 6.81, 'Un *attico* a *San Mariano di Corciano*, appena ristrutturato'),
-          (7.452, 13.164, '*131 m²* su due livelli, materiali di qualità e design moderno'),
-          (13.638, 20.754, 'Soggiorno a *doppia altezza*, *terrazzo* abitabile e balcone tutto intorno'),
-          (21.311, 27.54, 'Esposto a est e sud: *luce tutto il giorno* e vista sulla collina'),
-          (28.017, 37.306, 'Pranzo, cucina, matrimoniale con *cabina armadio* e bagno, secondo bagno'),
-          (44.45, 48.931, 'In parte arredato. Il prezzo è di *440.000 euro*')],
+   parete=(236, 232, 224), zoom=[1.15, 1.0], spost=0, musica='jonasblakewood-ambient-corporate-ambient-corporate-music-593999.mp3',
+   # video rifatto l'11/12 col cappotto cammello e le piantine (vecchio: annuncio-5564-v1.mp4)
+   righe=[(0.31, 5.47, 'Un *attico* a *San Mariano di Corciano*, appena ristrutturato'),
+          (6.07, 11.25, '*131 m²* su due livelli, materiali di qualità e design moderno'),
+          (11.68, 18.15, 'Soggiorno a *doppia altezza*, *terrazzo* abitabile e balcone tutto intorno'),
+          (18.65, 24.32, 'Esposto a est e sud: *luce tutto il giorno* e vista sulla collina'),
+          (24.75, 32.26, 'Pranzo, cucina, matrimoniale con *cabina armadio* e bagno, secondo bagno'),
+          (32.76, 39.23, 'Sopra: *studio* con terrazzo a tasca, seconda camera e *terzo bagno*'),
+          (39.69, 43.77, 'In parte arredato. Il prezzo è di *440.000 euro*')],
    salta=('04',),                      # 04 = planimetria
-   schede=[(1, '131 m²', 'su due livelli'), (5, '€ 440.000', 'San Mariano di Corciano')],
-   codice=None),                       # qui la frase del sito e' gia' quella giusta: si tiene intera
+   schede=[(1, '131 m²', 'su due livelli'), (6, '€ 440.000', 'San Mariano di Corciano')],
+   cima=.02, sito=(44.34, 47.41), codice=(47.77, 50.86, '5564')),
+ '4088': dict(citta='BASTIA UMBRA', sotto='vista su Assisi', luogo='Bastia Umbra (PG)', prezzo='€ 640.000',
+   parete=(226, 220, 210), zoom=[1.15, 1.0], spost=0, musica='alex-morgan-corporate-marimba-business-background-563569.mp3',
+   # video rifatto l'11/12 con l'abito grigio e la cartellina (vecchio: annuncio-4088-v1.mp4)
+   righe=[(0.31, 7.04, 'Oggi ti porto a *Bastia Umbra*, a vedere un *casale in pietra*'),
+          (7.58, 15.75, 'Ristrutturato con i materiali originali: *pietra a vista*, cotto, parquet e travi'),
+          (16.26, 19.67, 'Circa *400 m²* su due livelli'),
+          (20.14, 24.66, 'Piano terra: monolocale, *salone rustico* con camino e studio'),
+          (25.17, 31.71, 'Primo piano: *3 camere*, ognuna col suo bagno, e un *secondo appartamento*'),
+          (32.28, 39.84, '*4 ingressi* separati: oggi è affittato a *uso turistico*'),
+          (40.41, 46.90, 'Porticato e giardino di circa *6.000 m²*, con pozzo e *vista su Assisi*'),
+          (47.10, 49.64, 'Il prezzo è di *640.000 euro*')],
+   schede=[(2, '400 m²', 'su due livelli'), (7, '€ 640.000', 'Bastia Umbra (PG)')],
+   cima=.02, sito=(50.10, 53.54), codice=(53.94, 55.77, '4088')),
  '6312': dict(citta='CITTÀ DI CASTELLO', sotto='Perugia · Umbria', luogo='Città di Castello (PG)', prezzo='€ 198.000',
    parete=(214, 200, 186), zoom=[1.9, 1.5], spost=0, musica='paoloargento-business-of-the-year-award-161460.mp3',
    righe=[(1.115, 7.092, 'Un pezzo di *Umbria* autentica: *casale in pietra* sulle colline'),
@@ -213,7 +228,7 @@ class Ritaglio:
         return fg[0].transpose(1, 2, 0) * 255, np.clip((pha[0, 0] - .28) / .70, 0, 1)
 
 
-def trova_persona(video, S, tempi):
+def trova_persona(video, S, tempi, cima=.35):
     """dove sta Alvaro nel video originale: centro della testa, cima della testa, bordo sinistro"""
     xs, tops, cxs = [], [], []
     for t in tempi:
@@ -221,7 +236,7 @@ def trova_persona(video, S, tempi):
         x = (np.frombuffer(f, 'u1').reshape(H, W, 3).astype('f4') / 255).transpose(2, 0, 1)[None]; r = [np.zeros((1, 1, 1, 1), 'f4')] * 4
         for _ in range(6):
             fg, pha, *r = S.run(None, {'src': x, 'r1i': r[0], 'r2i': r[1], 'r3i': r[2], 'r4i': r[3], 'downsample_ratio': np.array([.25], 'f4')})
-        a = pha[0, 0] > .5; a[:int(H * .35)] = False                  # sopra ci sono logo, prezzo e scritte
+        a = pha[0, 0] > .5; a[:int(H * cima)] = False                  # sopra ci sono logo, prezzo e scritte
         rows = np.flatnonzero(a.sum(1) > 25); top = rows[0]
         head = a[top:top + 160]; cxs.append(np.flatnonzero(head.any(0)).mean())
         tops.append(top); xs.append(np.flatnonzero(a.any(0))[0])
@@ -233,7 +248,7 @@ def costruisci(id, uscita, prova=None):
     so = ort.SessionOptions(); so.intra_op_num_threads = 2
     S = ort.InferenceSession(os.environ.get('RVM_MODEL', 'rvm_mobilenetv3_fp32.onnx'), so, providers=['CPUExecutionProvider'])
     vdur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of', 'csv=p=0', video]))
-    CX, TOP, XL = trova_persona(video, S, [4, vdur * .4, vdur * .75])
+    CX, TOP, XL = trova_persona(video, S, [4, vdur * .4, vdur * .75], C.get('cima', .35))
     X0 = max(0, XL - 60) // 2 * 2; Y0 = int(max(0, TOP - 70)) // 2 * 2; rit = Ritaglio(video, X0, Y0, S)
     muro = parete(C['parete'], int(id)); foto = foto_annuncio(id, C.get('salta', ()))
     logo = Image.open(G + 'logo-cercocasa-tondo.png').convert('RGBA'); logo = logo.crop(logo.getbbox()); logo.thumbnail((170, 170))
@@ -244,7 +259,10 @@ def costruisci(id, uscita, prova=None):
     righe = C['righe']; pezzi = []
     for k, (s, e, txt) in enumerate(righe):
         pezzi.append(dict(src=video, a=s - .10, b=e + .16, riga=k, testo=txt))
-    pezzi.append(dict(src=QUI + SITO[0], a=SITO[1], b=SITO[2] + .05, riga='sito', testo=None))
+    if C.get('sito'):                       # video nuovi: la frase del sito e' gia' detta bene nello stesso video
+        pezzi.append(dict(src=video, a=C['sito'][0] - .05, b=C['sito'][1] + .10, riga='sito', testo=None))
+    else:
+        pezzi.append(dict(src=QUI + SITO[0], a=SITO[1], b=SITO[2] + .05, riga='sito', testo=None))
     if C['codice']:
         pezzi.append(dict(src=video, a=C['codice'][0], b=C['codice'][1] + .16, riga='codice', testo=None))
     else:                                     # 5564: "con il codice ..." segue direttamente
