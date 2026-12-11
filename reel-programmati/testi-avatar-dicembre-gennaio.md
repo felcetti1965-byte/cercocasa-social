@@ -140,7 +140,7 @@ In attesa, da rifare con abiti diversi dal 1/1/2027 (20 crediti al mese = circa 
 **Annunci in stile presentatore (richiesta 11/12):** stesse figure, abiti diversi, cartellina o piantine in mano.
 Nuovi look: "Professional architect with floor plans" (abito grigio, cartellina con planimetria) e
 "Architect with blueprints" (cappotto cammello, rotolo di piantine e planimetria).
-Generati: "Annuncio 4088 - cartellina", "Annuncio 5564 - piantine". In bozza (crediti HeyGen finiti): "Annuncio 4206 - cartellina".
+Fatti e in calendario: 13/12 Bastia Umbra 4088 (abito grigio, cartellina), 17/12 San Mariano 5564 (cappotto cammello, piantine). Tempi in CONFIG ricavati dalle pause (silencedetect); "cima=.02" perché la testa è in alto nel nuovo taglio. In bozza (crediti HeyGen finiti): "Annuncio 4206 - cartellina".
 Alvaro (11/12): si aspetta il mese nuovo per i crediti HeyGen. Da fare quando ci sono crediti: 4206 (cartellina), 4128 (piantine), 6312 (cartellina), 5486 (piantine). Testi: script-ID.txt, colonna sinistra.
 Dopo il download: rifare i tempi delle frasi in CONFIG di reel_presentatore.py (sono cambiati) e rimontare.
 
