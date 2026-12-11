@@ -119,5 +119,13 @@ velocità **Più veloce**, Gesti **Nessuno stile · Forte** (niente toni emotivi
 | 14 durata | f6d5d699a2f34b73bb29a8ea8c1d48f7 | piumino |
 | 15 visita | 7b9d94f554b54cc3b4441ace4148ec50 | maglione |
 
+**Look e gesti (richiesta di Alvaro, 11/12/2026 sera):** mai mani in tasca, deve muovere tutte e due le braccia con gesti mirati.
+Nuovo look HeyGen "Professional with a tablet" (giacca invernale blu, maglione grigio, tablet in mano, sfondo verde).
+In AI Studio: Impostazioni avanzate → "Movimento più espressivo" ON e movimento personalizzato:
+"Tiene il tablet con una mano e gesticola con l'altra; ogni tanto alza il tablet e lo indica, così si muovono entrambe le braccia.
+Gesti mirati sulle parole importanti, mai le mani in tasca. Energico e brillante, sorriso, guarda la camera."
+Rifatti così: "Caparra - tablet" (6e3c6798edf8481fbdfeea4aa6c1797d, 22 s) e "Seconda casa - tablet" (37c8efdc65714355b3ce0ffed0be72cb, 23 s).
+Prima di montarli: Alvaro li ascolta e dà l'ok (in calendario hanno "in_attesa": true finché non approva).
+
 I file scaricati vanno in E:\post per cercocasa\posto video dicembre 2026\dicembre gennaio (cartella già autorizzata).
 Montaggio: reel-programmati/monta_avatar.py video.mp4 testo.txt uscita.mp4 R,G,B
