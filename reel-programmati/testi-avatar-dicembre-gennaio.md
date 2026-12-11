@@ -129,14 +129,14 @@ Prima di montarli: Alvaro li ascolta e dà l'ok (in calendario hanno "in_attesa"
 
 **Stato 11/12 sera (rifatti in HeyGen con il look "Professional with a tablet", nome tolto da 9 e 13):**
 Caparra - tablet, Seconda casa - tablet, Auguri - tablet, Bilancio 2026 - tablet, Anticipo - tablet, Aste perizia - tablet,
-Concordato - tablet, Mutuo durata - tablet, Visita casa - tablet. Montato finora solo la caparra (approvato da Alvaro: "perfetto").
+Concordato - tablet, Mutuo durata - tablet, Visita casa - tablet. Montato finora solo la caparra (approvato da Alvaro: "perfetto"), già in calendario per il 27/12 senza blocco.
 Download: con il Chrome di Alvaro scende il primo file in Download, i successivi li blocca ("download multipli"): serve "Consenti" su app.heygen.com.
 
 **Annunci in stile presentatore (richiesta 11/12):** stesse figure, abiti diversi, cartellina o piantine in mano.
 Nuovi look: "Professional architect with floor plans" (abito grigio, cartellina con planimetria) e
 "Architect with blueprints" (cappotto cammello, rotolo di piantine e planimetria).
 Generati: "Annuncio 4088 - cartellina", "Annuncio 5564 - piantine". In bozza (crediti HeyGen finiti): "Annuncio 4206 - cartellina".
-Da fare quando ci sono crediti: 4206 (cartellina), 4128 (piantine), 6312 (cartellina), 5486 (piantine). Testi: script-ID.txt, colonna sinistra.
+Alvaro (11/12): si aspetta il mese nuovo per i crediti HeyGen. Da fare quando ci sono crediti: 4206 (cartellina), 4128 (piantine), 6312 (cartellina), 5486 (piantine). Testi: script-ID.txt, colonna sinistra.
 Dopo il download: rifare i tempi delle frasi in CONFIG di reel_presentatore.py (sono cambiati) e rimontare.
 
 I file scaricati vanno in E:\post per cercocasa\posto video dicembre 2026\dicembre gennaio (cartella già autorizzata).
