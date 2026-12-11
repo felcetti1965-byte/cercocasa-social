@@ -1,5 +1,12 @@
 # Reel con l'avatar di Alvaro: dicembre 2026 e gennaio 2027
 
+**Niente nome "Alvaro" detto dall'avatar (richiesta di Alvaro, 11/12/2026):** la voce lo pronuncia male.
+Nei testi si dice "sono di Cercocasa Ùmbria" o "ci vediamo su Cercocasa Ùmbria". Il nome resta solo scritto nella didascalia.
+- 7 caparra: già corretto (tolto "Io sono Alvaro" dal video HeyGen, poi rimontato).
+- 9 auguri e 13 concordato: i video HeyGen già fatti dicono ancora il nome. Quando si scaricano, tagliare la frase col nome
+  (9: togliere "Ciao, sono Alvaro di Cercocasa Umbria." e partire da "Ti faccio gli auguri"; 13: togliere "Io sono Alvaro,")
+  oppure rigenerarli in HeyGen con il testo nuovo qui sotto.
+
 Ogni testo dura 25-30 secondi letto con calma. Si incolla in HeyGen, si genera il video 9:16
 e si mette in reel-programmati/ con il nome indicato. Poi si aggiungono sottotitoli e logo con
 stile_reel_avatar.py e una riga in calendario.json (didascalia con "🎥 Video realizzato con l'avatar IA di Alvaro.").
@@ -17,7 +24,7 @@ Stai per firmare il preliminare? Guarda una parola: caparra confirmatoria o peni
 Con la confirmatoria, se ti tiri indietro tu, la perdi. Se si tira indietro il venditore, ti restituisce il doppio.
 Con la penitenziale paghi quella cifra e sei libero di uscire.
 Leggi bene prima di firmare. E se hai un dubbio, chiedi al notaio.
-Io sono Alvaro, ci vediamo su Cercocasa Umbria.
+Ci vediamo su Cercocasa Ùmbria.
 
 ## 8. Casa per le vacanze (uscita 20/12) · reel-avatar-8-seconda-casa.mp4
 Sogni una casa in Umbria per le vacanze? Prima fai questo conto.
@@ -27,7 +34,7 @@ Chiedi la visura catastale prima di fare l'offerta.
 Le case vacanza le trovi su cercocasaumbria.it.
 
 ## 9. Auguri e piano 2027 (uscita 23/12) · reel-avatar-9-auguri.mp4
-Ciao, sono Alvaro di Cercocasa Umbria. Ti faccio gli auguri con un consiglio.
+Ciao, sono di Cercocasa Ùmbria. Ti faccio gli auguri con un consiglio.
 Se nel 2027 vuoi comprare casa, a gennaio fai due cose: calcola la rata che puoi pagare,
 circa un terzo dello stipendio, e chiedi una prevalutazione del mutuo.
 Poi scegli due zone e attiva gli avvisi gratuiti sul sito.
@@ -59,7 +66,7 @@ Hai una casa da affittare a Perugia? Guarda il canone concordato.
 Oggi, su un affitto da 600 euro al mese, con la cedolare al 10 per cento paghi 720 euro l'anno invece di 1.512.
 E la Manovra 2027 propone di scendere ancora, al 5 per cento.
 Per il contratto ti aiuta UPPI, a Ponte San Giovanni, al 349 846 0761.
-Io sono Alvaro, ci vediamo su Cercocasa Umbria.
+Sono di Cercocasa Ùmbria, ci vediamo sul sito.
 
 ## 14. Durata del mutuo (uscita 11/1) · reel-avatar-14-durata.mp4
 Mutuo a 20 o a 30 anni? Guarda cosa cambia su 120.000 euro al 3,3 per cento.
