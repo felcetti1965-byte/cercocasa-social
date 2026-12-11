@@ -62,7 +62,7 @@ def testo_tiktok(testo):
 prova = "--prova" in sys.argv
 voci = json.loads(CAL.read_text())
 oggi = date.today().isoformat()
-da_fare = [v for v in voci if not v.get("pubblicato") and v["data"] <= oggi]
+da_fare = [v for v in voci if not v.get("pubblicato") and not v.get("in_attesa") and v["data"] <= oggi]  # in_attesa: aspetta l'ok di Alvaro
 # TikTok: solo i reel (non i caroselli), dal 3 dicembre in poi, uno al giorno
 da_tiktok = [v for v in voci if v.get("video") and not v.get("immagini") and not v.get("tiktok")
              and "2026-12-03" <= v["data"] <= oggi]
