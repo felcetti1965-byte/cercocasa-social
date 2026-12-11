@@ -5207,6 +5207,102 @@
    "prezzo": "€ 27.750",
    "comune": "Sellano",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6355"
+  },
+  {
+   "id": 6449,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T02:58",
+   "titolo": "Affitto Appartamento Centro Storico Terni",
+   "prezzo": "€ 1.100/mese",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6449/copertina-cc7d9b09c6.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6449",
+   "facebook_id": "1243547664762154",
+   "instagram_id": "18348819007259969"
+  },
+  {
+   "id": 6455,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T03:03",
+   "titolo": "Villa in Vendita Via dei Narcisi Perugia",
+   "prezzo": "€ 300.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6455/copertina-cbe79aeee6.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6455",
+   "facebook_id": "2917912601913884",
+   "instagram_id": "17982257862157186"
+  },
+  {
+   "id": 6448,
+   "sei": "affitto-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T03:07",
+   "titolo": "Affito Stanze in Appartamento Terni",
+   "prezzo": "",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6448/copertina-ac124faf1d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6448",
+   "facebook_id": "1467989741566677",
+   "instagram_id": "17981771679155664"
+  },
+  {
+   "id": 6447,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T03:12",
+   "titolo": "Appartamento Affitto Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6447/copertina-2f33b6a5ba.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6447",
+   "facebook_id": "1495090076061399",
+   "instagram_id": "18102470666438910"
+  },
+  {
+   "id": 4671,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T03:17",
+   "titolo": "Ufficio all’asta ad Acquasparta, Frazione Casigliano Campagna, Frazione Casigliano Campagna – piano 1, 8 locali",
+   "prezzo": "€ 125.400",
+   "comune": "Acquasparta",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4671/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4671",
+   "facebook_id": "1123948333978403",
+   "instagram_id": "18084732329384015"
+  },
+  {
+   "id": 5242,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-11T03:22",
+   "titolo": "Palazzo all’asta a Trevi, Via Cavour – 30 locali",
+   "prezzo": "€ 1.019.729",
+   "comune": "Trevi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5242/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5242",
+   "facebook_id": "2439871863511344",
+   "instagram_id": "17946238395388653"
   }
  ],
  "versione": 7
