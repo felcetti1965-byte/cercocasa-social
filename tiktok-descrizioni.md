@@ -1,13 +1,13 @@
-# TikTok del 10/12/2026
+# TikTok del 11/12/2026
 
 ## Asta Perugia
 
 ```
-🏠 Villa all’asta a Trevi, Via Monte Bianco – 16 locali
-⚖️ All'asta a Trevi: si parte € 310.381!
-16 locali · 404 m²
+🏠 Casa indipendente all’asta a Sellano, Località Le Terne – 6 locali
+⚖️ All'asta a Sellano: si parte € 27.750!
+6 locali · 152 m²
 Annuncio di AFFARI IN ASTA TERNI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6423) · link in bio
-#trevi #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6355) · link in bio
+#sellano #umbria #asteimmobiliari #perugia #case
 ```
