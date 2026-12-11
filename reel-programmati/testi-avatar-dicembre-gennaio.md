@@ -74,3 +74,24 @@ Guarda gli angoli dei soffitti: le macchie di muffa si vedono lì.
 Apri i rubinetti e controlla la pressione dell'acqua.
 E torna una seconda volta di sera, per sentire i rumori.
 Altri consigli ogni sera su Cercocasa Umbria.
+
+---
+
+## Stato al 11/12/2026: video 7-15 GENERATI in HeyGen (da scaricare e montare)
+Look invernali nuovi (sfondo verde): "grey turtleneck coat" (cappotto), piumino blu con maglione bordeaux, maglione a trecce cammello.
+Gesti: Avatar 6, stile diverso per ogni video. Nel testo scritto "Cercocasa Ùmbria" per l'accento giusto.
+
+| N. | Video HeyGen (app.heygen.com/avatar-video/…) | Look | Gesti |
+|---|---|---|---|
+| 7 caparra | 106df9d89a974262a6b2453700dcdbe4 | cappotto | Automatico · Discreto |
+| 8 seconda casa | 17ed0344f65848ff89ae467bd2ce565f | piumino | Amichevole · Discreto |
+| 9 auguri | 7c7c1144985f4fef97beea878b61c3e7 | maglione | Sincero · Discreto |
+| 10 bilancio | 451fdd1326294938b117fd93ed488dab | cappotto | Sicuro · Forte |
+| 11 anticipo | b43ea7e3c88942868400399588e72766 | piumino | Entusiasta · Forte |
+| 12 aste | a7fc9270ea48454cb13071f546e2560d | maglione | Sicuro · Discreto |
+| 13 concordato | 2f0fae553b3642ad983c926bc7f01bdc | cappotto | Amichevole · Forte |
+| 14 durata | 85981d5ade7e4efdae9dedca1b13333c | piumino | Sincero · Discreto |
+| 15 visita | 59034624d04b4594b61737309fc271de | maglione | Informale · Forte |
+
+Da fare: scaricarli (1080p, ~70 MB l'uno) sul computer di Alvaro e copiarli qui (files2.heygen.ai è bloccato dal container),
+controllare la pronuncia di "Ùmbria", scontornare e montare (sottotitoli, logo, chiusura), poi aggiungerli in calendario.json.
