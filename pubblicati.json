@@ -5303,6 +5303,115 @@
    "url": "https://www.cercocasaumbria.it/immobile.php?id=5242",
    "facebook_id": "2439871863511344",
    "instagram_id": "17946238395388653"
+  },
+  {
+   "id": 6397,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:18",
+   "titolo": "Vendesi appartamento luminoso in zona strategica",
+   "prezzo": "€ 90.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6397/copertina-6e6a4bf00e.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6397",
+   "facebook_id": "1846785296357173",
+   "instagram_id": "17973253269199134"
+  },
+  {
+   "id": 6452,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:23",
+   "titolo": "Vendita Appartamento Centro Storico Perugia",
+   "prezzo": "€ 125.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6452/copertina-3b2fb83485.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6452",
+   "facebook_id": "1845711466773633",
+   "instagram_id": "18479108998139960"
+  },
+  {
+   "id": 6439,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:28",
+   "titolo": "Affitto Appartamento Via Benedetta Perugia",
+   "prezzo": "€ 1.000/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6439/copertina-3495436131.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6439",
+   "facebook_id": "3016127212073777",
+   "instagram_id": "18121443061810832"
+  },
+  {
+   "id": 6442,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:32",
+   "titolo": "Appartamento all’asta a Narni – piano rialzato, 3 locali",
+   "prezzo": "€ 18.984",
+   "comune": "Narni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6442/foto-ufficiale-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6442",
+   "facebook_id": "29635130819432784",
+   "instagram_id": "18088313840720098"
+  },
+  {
+   "id": 5176,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:37",
+   "titolo": "Villa a schiera all’asta a Giano dell'Umbria, Via I Maggio – piano terra, 5 locali",
+   "prezzo": "€ 90.125",
+   "comune": "Giano dell'Umbria",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5176/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5176",
+   "facebook_id": "1210707565248895",
+   "instagram_id": "17960225991277890"
+  },
+  {
+   "id": 6404,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-12T06:42",
+   "titolo": "Bilocale Vendita Zona San Rocco Terni",
+   "prezzo": "€ 29.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6404/copertina-5f03821ed1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6404",
+   "facebook_id": "2414307769314556",
+   "instagram_id": "18423513928095156"
+  },
+  {
+   "id": 6262,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b1cef030a134418163a6d25",
+   "data": "2026-12-12T06:51:50",
+   "titolo": "Villa con Piscina Vendita Piedimonte Terni",
+   "prezzo": "€ 420.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6262"
   }
  ],
  "versione": 7
