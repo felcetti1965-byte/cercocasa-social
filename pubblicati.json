@@ -5425,6 +5425,102 @@
    "prezzo": "€ 300.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6455"
+  },
+  {
+   "id": 6383,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:33",
+   "titolo": "Vendita Attico Elce",
+   "prezzo": "€ 350.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6383/copertina-ae56db96d8.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6383",
+   "facebook_id": "1732707755532810",
+   "instagram_id": "18201666892383609"
+  },
+  {
+   "id": 6430,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:37",
+   "titolo": "Appartamento in Affitto Centro Storico Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6430/copertina-3e88e64e2d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6430",
+   "facebook_id": "1781211686310944",
+   "instagram_id": "17915656323578427"
+  },
+  {
+   "id": 6306,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:42",
+   "titolo": "Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali",
+   "prezzo": "€ 81.230",
+   "comune": "Todi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6306/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6306",
+   "facebook_id": "4754948814791830",
+   "instagram_id": "18119340632034031"
+  },
+  {
+   "id": 6443,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:46",
+   "titolo": "Vendita Appartamento Villa Pitignano Perugia",
+   "prezzo": "€ 135.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6443/copertina-02604ca16c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6443",
+   "facebook_id": "1031975342628534",
+   "instagram_id": "18134926388490668"
+  },
+  {
+   "id": 6431,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:52",
+   "titolo": "Appartamento Affitto Zona Universitaria",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6431/copertina-b818203d70.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6431",
+   "facebook_id": "1153088267349777",
+   "instagram_id": "18148693669607284"
+  },
+  {
+   "id": 5185,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-13T01:57",
+   "titolo": "Appartamento all’asta a Marsciano, Via Dalmazia – piano 1, 6 locali",
+   "prezzo": "€ 112.950",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5185/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5185",
+   "facebook_id": "1023109240870731",
+   "instagram_id": "17951571048085932"
   }
  ],
  "versione": 7
