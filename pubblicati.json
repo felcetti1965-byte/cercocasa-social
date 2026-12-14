@@ -5534,6 +5534,102 @@
    "prezzo": "€ 1.000/mese",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6427"
+  },
+  {
+   "id": 6425,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:25",
+   "titolo": "Elegante Appartamento Via dei Filosofi Perugia",
+   "prezzo": "€ 230.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6425/copertina-51d84724b4.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6425",
+   "facebook_id": "1618850120270787",
+   "instagram_id": "18135914455701129"
+  },
+  {
+   "id": 6428,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:30",
+   "titolo": "Appartamento in Affitto a Pretola",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6428/copertina-b293d50b5d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6428",
+   "facebook_id": "2269252540331652",
+   "instagram_id": "17887973460526429"
+  },
+  {
+   "id": 6243,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:35",
+   "titolo": "Appartamento all’asta a Gualdo Cattaneo, Via San Silvestro – 4 locali",
+   "prezzo": "€ 34.798",
+   "comune": "Gualdo Cattaneo",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6243/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6243",
+   "facebook_id": "1811518780132445",
+   "instagram_id": "17990600658131531"
+  },
+  {
+   "id": 6381,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:40",
+   "titolo": "Appartamento Via Galilei Perugia",
+   "prezzo": "€ 149.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6381/copertina-e6979e9164.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6381",
+   "facebook_id": "1197274472992797",
+   "instagram_id": "17894356980688254"
+  },
+  {
+   "id": 6429,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:45",
+   "titolo": "Affitto Appartamento Monteluce Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6429/copertina-c22daef1cc.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6429",
+   "facebook_id": "1158960336755640",
+   "instagram_id": "18119335547029215"
+  },
+  {
+   "id": 5156,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-14T01:50",
+   "titolo": "Appartamento all’asta a Foligno, Via del Roccolo – piano terra, 4 locali",
+   "prezzo": "€ 62.927",
+   "comune": "Foligno",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5156/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5156",
+   "facebook_id": "1918598315817602",
+   "instagram_id": "17905686588612622"
   }
  ],
  "versione": 7
