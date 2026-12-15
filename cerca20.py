@@ -27,3 +27,4 @@ for i in ids:
 tutti.sort(key=lambda a: -len(a["foto"]))
 stat["foto"] = [len(a["foto"]) for a in tutti]
 json.dump({"stat": stat, "annunci": [a for a in tutti if len(a["foto"]) >= 20][:80]}, open("annunci20.json", "w"), ensure_ascii=False, indent=1)
+# rilancio 15/12
