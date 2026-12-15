@@ -5643,6 +5643,102 @@
    "prezzo": "€ 4.000/mese",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6447"
+  },
+  {
+   "id": 6527,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:09",
+   "titolo": "Appartamento in Vendita Terni",
+   "prezzo": "€ 142.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6527/copertina-5689c7b2c9.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6527",
+   "facebook_id": "1470185651761514",
+   "instagram_id": "18123978380323078"
+  },
+  {
+   "id": 6520,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:14",
+   "titolo": "Vendita Appartamento Centro Perugia",
+   "prezzo": "€ 120.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6520/copertina-8d042d8965.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6520",
+   "facebook_id": "4649909162005477",
+   "instagram_id": "18001944384059027"
+  },
+  {
+   "id": 6446,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:19",
+   "titolo": "Affitto Bilocale Centro Storico Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6446/copertina-ebe9169919.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6446",
+   "facebook_id": "1846592633285916",
+   "instagram_id": "18142864090652585"
+  },
+  {
+   "id": 5617,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:24",
+   "titolo": "Appartamento all’asta a Trevi, Frazione Matigge, Via Narni – 4 locali",
+   "prezzo": "€ 82.500",
+   "comune": "Trevi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5617/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5617",
+   "facebook_id": "2173465929929740",
+   "instagram_id": "17876491989644106"
+  },
+  {
+   "id": 6525,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:28",
+   "titolo": "Appartamento Via Oberdan Terni",
+   "prezzo": "€ 65.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6525/copertina-abf4fabf3c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6525",
+   "facebook_id": "1175796292092452",
+   "instagram_id": "17959866381301084"
+  },
+  {
+   "id": 6521,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-15T07:33",
+   "titolo": "Vendita Appartamento Montelaguardia",
+   "prezzo": "€ 118.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6521/copertina-f17d12a5bb.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6521",
+   "facebook_id": "1517823980221814",
+   "instagram_id": "18202049176392343"
   }
  ],
  "versione": 7
