@@ -9,7 +9,7 @@ Nei testi si dice "sono di Cercocasa Ùmbria" o "ci vediamo su Cercocasa Ùmbria
 
 Ogni testo dura 25-30 secondi letto con calma. Si incolla in HeyGen, si genera il video 9:16
 e si mette in reel-programmati/ con il nome indicato. Poi si aggiungono sottotitoli e logo con
-stile_reel_avatar.py e una riga in calendario.json (didascalia con "🎥 Video realizzato con l'avatar IA di Alvaro.").
+stile_reel_avatar.py e una riga in calendario.json (didascalia SENZA la riga sull'avatar IA: Alvaro l'ha vietata il 3/12).
 Ogni reel riprende il carosello della stessa settimana, così chi vede uno trova l'altro.
 
 

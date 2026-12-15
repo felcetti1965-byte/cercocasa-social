@@ -61,6 +61,10 @@ def testo_tiktok(testo):
 
 prova = "--prova" in sys.argv
 voci = json.loads(CAL.read_text())
+# Alvaro (3/12): nelle didascalie non deve mai esserci la riga sull'avatar IA
+for _v in voci:
+    if _v.get("testo"):
+        _v["testo"] = "\n".join(r for r in _v["testo"].split("\n") if "avatar IA" not in r).rstrip()
 oggi = date.today().isoformat()
 da_fare = [v for v in voci if not v.get("pubblicato") and not v.get("in_attesa") and v["data"] <= oggi]  # in_attesa: aspetta l'ok di Alvaro
 # TikTok: solo i reel (non i caroselli), dal 3 dicembre in poi, uno al giorno
