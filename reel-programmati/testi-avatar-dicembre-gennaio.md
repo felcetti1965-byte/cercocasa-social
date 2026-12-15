@@ -146,3 +146,11 @@ Dopo il download: rifare i tempi delle frasi in CONFIG di reel_presentatore.py (
 
 I file scaricati vanno in E:\post per cercocasa\posto video dicembre 2026\dicembre gennaio (cartella già autorizzata).
 Montaggio: reel-programmati/monta_avatar.py video.mp4 testo.txt uscita.mp4 R,G,B
+
+**Annunci nuovi per gennaio (scelti il 15/12/2026):** 4181 Tuoro (4/1), 613 Torgiano (7/1), 4877 Amelia (10/1), 786 Tavernelle (13/1),
+3012 Deruta (16/1), 6313 Agello (18/1), 4199 Spello (20/1). Tutti con almeno 20 foto, niente aste e niente filigrane di altre agenzie
+(scartato 4883 Todi: foto con la filigrana "Todi Immobiliare"; nel 3012 non usare le foto 16-23 del sito, hanno la filigrana immobiliare.it).
+Testi per HeyGen: `script-ID.txt` (colonna sinistra = parlato, destra = sottotitolo). Foto: `caroselli/ID/`.
+In calendario con `in_attesa: true` finché il video non è montato con reel_presentatore.py (aggiungere la voce in CONFIG).
+Se i crediti HeyGen non bastano, si possono pubblicare come caroselli (`carosello_alternativo`).
+Abiti da alternare: abito grigio con cartellina, cappotto cammello con piantine, maglione panna, piumino, giacca col tablet: mai due di fila uguali.
