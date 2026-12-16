@@ -1,13 +1,13 @@
-# TikTok del 15/12/2026
+# TikTok del 16/12/2026
 
-## Affitto Perugia
+## Asta Perugia
 
 ```
-🏠 Villetta Affitto Perugia
-🔑 In affitto a Perugia: € 4.000/mese
-9 locali · 2 bagni · 78 m²
-Annuncio di QUALITY LIVING IMMOBILIARE
+🏠 Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali
+⚖️ All'asta a Todi: si parte € 81.230!
+10 locali · 264 m²
+Annuncio di AFFARI IN ASTA TERNI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6447) · link in bio
-#perugia #umbria #casainaffitto #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6306) · link in bio
+#todi #umbria #asteimmobiliari #perugia #case
 ```
