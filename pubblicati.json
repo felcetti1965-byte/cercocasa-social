@@ -5752,6 +5752,102 @@
    "prezzo": "€ 81.230",
    "comune": "Todi",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6306"
+  },
+  {
+   "id": 6524,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:13",
+   "titolo": "Vendita Casa Singola Via Murri Terni",
+   "prezzo": "€ 255.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6524/copertina-d02c39f15a.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6524",
+   "facebook_id": "1502434941846096",
+   "instagram_id": "17873761809660725"
+  },
+  {
+   "id": 6569,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:18",
+   "titolo": "Esclusivo Attico con Veranda Solare e Ampie Terrazze",
+   "prezzo": "€ 295.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6569/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6569",
+   "facebook_id": "1574814451121035",
+   "instagram_id": "17916393801580496"
+  },
+  {
+   "id": 6395,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:22",
+   "titolo": "Appartamento Affitto Villa Pitignano",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6395/copertina-28c1fc1cd6.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6395",
+   "facebook_id": "1884663219193223",
+   "instagram_id": "18137659183805616"
+  },
+  {
+   "id": 6585,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:27",
+   "titolo": "Garage all’asta a Comune di Stroncone – seminterrato",
+   "prezzo": "€ 9.197",
+   "comune": "Comune di Stroncone",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6585/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6585",
+   "facebook_id": "1445674317597258",
+   "instagram_id": "18120575477013064"
+  },
+  {
+   "id": 5576,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:31",
+   "titolo": "Appartamento all’asta a Bevagna, Via Flaminia – 2 locali",
+   "prezzo": "€ 24.750",
+   "comune": "Bevagna",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5576/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5576",
+   "facebook_id": "1473392541054463",
+   "instagram_id": "18127247197947116"
+  },
+  {
+   "id": 6523,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-16T06:36",
+   "titolo": "Vendita Appartamento San Giovanni Terni",
+   "prezzo": "€ 105.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6523/copertina-a38cb3c066.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6523",
+   "facebook_id": "1847968863139581",
+   "instagram_id": "17925848721234228"
   }
  ],
  "versione": 7
