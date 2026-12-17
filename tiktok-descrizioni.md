@@ -1,13 +1,13 @@
-# TikTok del 16/12/2026
+# TikTok del 17/12/2026
 
 ## Asta Perugia
 
 ```
-🏠 Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali
-⚖️ All'asta a Todi: si parte € 81.230!
-10 locali · 264 m²
+🏠 Appartamento all’asta a Foligno, Via Fiamenga – 2 locali
+⚖️ All'asta a Foligno: si parte € 75.723!
+2 locali · 54 m²
 Annuncio di AFFARI IN ASTA TERNI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6306) · link in bio
-#todi #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 5401) · link in bio
+#foligno #umbria #asteimmobiliari #perugia #case
 ```

@@ -5848,6 +5848,115 @@
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6523",
    "facebook_id": "1847968863139581",
    "instagram_id": "17925848721234228"
+  },
+  {
+   "id": 6598,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:02",
+   "titolo": "Appartamento in Vendita Via Eugenio Chiesa Terni",
+   "prezzo": "€ 42.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6598/copertina-0263be6c84.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6598",
+   "facebook_id": "1470050141781500",
+   "instagram_id": "17996277027119234"
+  },
+  {
+   "id": 6606,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:07",
+   "titolo": "Vendita Appartamento Via dei Lilla' Perugia",
+   "prezzo": "€ 125.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6606/copertina-efc87359f1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6606",
+   "facebook_id": "1947258596438151",
+   "instagram_id": "17885448540547639"
+  },
+  {
+   "id": 6609,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:11",
+   "titolo": "Affitto Appartamento Centro Storico Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6609/copertina-4945d87673.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6609",
+   "facebook_id": "1826384881923970",
+   "instagram_id": "18421322098090617"
+  },
+  {
+   "id": 5573,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:16",
+   "titolo": "Appartamento all’asta a Collazzone, Frazione Collepepe, Via Tiberina – piano 2, 3 locali",
+   "prezzo": "€ 55.468",
+   "comune": "Collazzone",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5573/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5573",
+   "facebook_id": "2567963333613982",
+   "instagram_id": "17880422700584001"
+  },
+  {
+   "id": 6605,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:21",
+   "titolo": "Vendita Appartamento Via XIV Settembre Perugia",
+   "prezzo": "€ 250.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6605/copertina-3805aff09e.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6605",
+   "facebook_id": "5550143918543386",
+   "instagram_id": "18114420629234486"
+  },
+  {
+   "id": 6588,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-17T06:26",
+   "titolo": "Appartamento Affitto Traversa Corso Garibaldi Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6588/copertina-0340f7494f.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6588",
+   "facebook_id": "1196487389991009",
+   "instagram_id": "17919665019284301"
+  },
+  {
+   "id": 5401,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2381b03a467eccfff0b675",
+   "data": "2026-12-17T06:31:19",
+   "titolo": "Appartamento all’asta a Foligno, Via Fiamenga – 2 locali",
+   "prezzo": "€ 75.723",
+   "comune": "Foligno",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5401"
   }
  ],
  "versione": 7
