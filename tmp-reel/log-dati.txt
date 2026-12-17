@@ -1,0 +1,33 @@
+chiave presente: False
+ok 5576 Appartamento all’asta a Bevagna, Via Flaminia – 2 locali € 24.750 75 2 18
+ok 5573 Appartamento all’asta a Collazzone, Frazione Collepepe, Via Tiberina – piano 2, 3 locali € 55.468 72 3 21
+ok 5617 Appartamento all’asta a Trevi, Frazione Matigge, Via Narni – 4 locali € 82.500 116 4 24
+ok 5156 Appartamento all’asta a Foligno, Via del Roccolo – piano terra, 4 locali € 62.927 106 4 20
+ok 5401 Appartamento all’asta a Foligno, Via Fiamenga – 2 locali € 75.723 54 2 22
+ok 6368 Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali € 54.450 127 5 20
+ok 5176 Villa a schiera all’asta a Giano dell'Umbria, Via I Maggio – piano terra, 5 locali € 90.125 129 5 21
+ok 6243 Appartamento all’asta a Gualdo Cattaneo, Via San Silvestro – 4 locali € 34.798 97 4 22
+ok 5185 Appartamento all’asta a Marsciano, Via Dalmazia – piano 1, 6 locali € 112.950 217 6 23
+ok 6306 Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali € 81.230 264 10 22
+ok 5587 Bilocale Affitto a Cospea  45  5
+ok 6308 Bilocale Affitto Borgo Rivo Terni  56  2
+non piu online 6266
+ok 6264 Appartamento Affitto Zona XX Settembre Perugia  50 3 4
+non piu online 6265
+non piu online 6407
+non piu online 6372
+ok 6396 Affitto Appartamento Villa Pitignano  125 3 3
+ok 6395 Appartamento Affitto Villa Pitignano  126  2
+ok 6441 Appartamento in villa in affitto Monteluce Perugia   3 23
+ok 6430 Appartamento in Affitto Centro Storico Perugia  60  10
+ok 6431 Appartamento Affitto Zona Universitaria  95 3 10
+ok 6427 Appartamento Affitto Pieve di Campo € 1.000/mese 100  16
+ok 6428 Appartamento in Affitto a Pretola  55  14
+non piu online 6429
+ok 6446 Affitto Bilocale Centro Storico Perugia  45 3 6
+ok 6609 Affitto Appartamento Centro Storico Perugia  110 2 11
+ok 6588 Appartamento Affitto Traversa Corso Garibaldi Perugia  90 2 12
+ok 6439 Affitto Appartamento Via Benedetta Perugia € 1.000/mese 95 4 3
+ok 5683 Appartamento Affitto Ponte San Giovanni  101  10
+ok 5678 Appartamento I Affitto Zona Fontivegge  80  5
+non piu online 5726
