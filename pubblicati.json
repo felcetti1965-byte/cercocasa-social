@@ -5957,6 +5957,115 @@
    "prezzo": "€ 75.723",
    "comune": "Foligno",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=5401"
+  },
+  {
+   "id": 6623,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T05:58",
+   "titolo": "Vendita Appartamento Via di Vittorio Terni",
+   "prezzo": "€ 135.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6623/copertina-4589816678.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6623",
+   "facebook_id": "1551425983753062",
+   "instagram_id": "17951722917379763"
+  },
+  {
+   "id": 6626,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T06:03",
+   "titolo": "Vendita Appartamento Via Briganti",
+   "prezzo": "€ 115.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6626/copertina-ea3a3b3ba0.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6626",
+   "facebook_id": "1635697397822011",
+   "instagram_id": "18033285164920485"
+  },
+  {
+   "id": 6630,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T06:08",
+   "titolo": "Appartamento 110 Mq con Terrazza – San Sisto, Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6630/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6630",
+   "facebook_id": "1220089460546410",
+   "instagram_id": "18021052511986834"
+  },
+  {
+   "id": 6631,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T06:12",
+   "titolo": "Immobile all’asta a San Venanzo",
+   "prezzo": "€ 171.914",
+   "comune": "San Venanzo",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6631/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6631",
+   "facebook_id": "1117668041304809",
+   "instagram_id": "17930929827282006"
+  },
+  {
+   "id": 6240,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T06:17",
+   "titolo": "Appartamento all’asta a Spoleto, Frazione Valle San Martino – 4 locali",
+   "prezzo": "€ 9.088",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6240/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6240",
+   "facebook_id": "3424277454410664",
+   "instagram_id": "18138283777774322"
+  },
+  {
+   "id": 6615,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-18T06:22",
+   "titolo": "Vendita Appartamento Strada di Vallestretta Terni",
+   "prezzo": "€ 89.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6615/copertina-1c3f2439ab.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6615",
+   "facebook_id": "1482548790683612",
+   "instagram_id": "18186030559439739"
+  },
+  {
+   "id": 6287,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b24d2cceb59fee147483651",
+   "data": "2026-12-18T06:29:35",
+   "titolo": "Vendita Appartamento Terni Centro",
+   "prezzo": "€ 169.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6287"
   }
  ],
  "versione": 7
