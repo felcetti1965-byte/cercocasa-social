@@ -6066,6 +6066,115 @@
    "prezzo": "€ 169.000",
    "comune": "Terni",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6287"
+  },
+  {
+   "id": 6614,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T05:59",
+   "titolo": "Appartamento Vendita Via del Lanificio Terni",
+   "prezzo": "€ 69.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6614/copertina-5c59fc35c9.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6614",
+   "facebook_id": "1151425954167342",
+   "instagram_id": "18290186734288506"
+  },
+  {
+   "id": 6632,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T06:04",
+   "titolo": "Vendita Appartamento Ponte San Giovanni",
+   "prezzo": "€ 189.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6632/copertina-11b505f553.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6632",
+   "facebook_id": "2275270586719170",
+   "instagram_id": "18120235838162553"
+  },
+  {
+   "id": 6620,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T06:08",
+   "titolo": "Affitto Appartamento Via Pinturicchio",
+   "prezzo": "€ 1.000/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6620/copertina-b19612a44a.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6620",
+   "facebook_id": "1731273568359679",
+   "instagram_id": "18114536789217634"
+  },
+  {
+   "id": 6336,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T06:13",
+   "titolo": "Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali",
+   "prezzo": "€ 54.450",
+   "comune": "Nocera Umbra",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6336/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6336",
+   "facebook_id": "2133890943905101",
+   "instagram_id": "17925169425529325"
+  },
+  {
+   "id": 6613,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T06:18",
+   "titolo": "Appartamento in Vendita Centro Storico Terni",
+   "prezzo": "€ 90.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6613/copertina-b820024f10.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6613",
+   "facebook_id": "1516276873788318",
+   "instagram_id": "18141662749643410"
+  },
+  {
+   "id": 6591,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-19T06:23",
+   "titolo": "Villa di Prossima Realizzazione Gualtarella Perugia",
+   "prezzo": "€ 780.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6591/copertina-6eccd553b9.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6591",
+   "facebook_id": "1960438495333044",
+   "instagram_id": "18053250431835776"
+  },
+  {
+   "id": 6569,
+   "tt": "vendita-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b262481ba730dc91887637b",
+   "data": "2026-12-19T06:30:28",
+   "titolo": "Esclusivo Attico con Veranda Solare e Ampie Terrazze",
+   "prezzo": "€ 295.000",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6569"
   }
  ],
  "versione": 7

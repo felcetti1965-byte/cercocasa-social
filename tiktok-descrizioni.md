@@ -1,13 +1,13 @@
-# TikTok del 18/12/2026
+# TikTok del 19/12/2026
 
-## Vendita Terni
+## Vendita Perugia
 
 ```
-🏠 Vendita Appartamento Terni Centro
-🏠 Nuova in vendita a Terni: € 169.000
-6 locali · 2 bagni · 138 m²
-Annuncio di DALMAZIA IMMOBILIARE
+🏠 Esclusivo Attico con Veranda Solare e Ampie Terrazze
+🏠 Nuova in vendita a Perugia: € 295.000
+5 locali · 2 bagni · 130 m²
+Annuncio di SINERGIE IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6287) · link in bio
-#terni #umbria #casainvendita #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6569) · link in bio
+#perugia #umbria #casainvendita #case #immobiliare
 ```
