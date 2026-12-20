@@ -6175,6 +6175,115 @@
    "prezzo": "€ 295.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6569"
+  },
+  {
+   "id": 6586,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T05:58",
+   "titolo": "Vendita Appartamento Centro Storico Perugia",
+   "prezzo": "€ 249.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6586/copertina-bf9fc94626.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6586",
+   "facebook_id": "1507282401608591",
+   "instagram_id": "18225950923348541"
+  },
+  {
+   "id": 6619,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T06:04",
+   "titolo": "Affitto Appartamento Monteluce",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6619/copertina-bae94a1778.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6619",
+   "facebook_id": "1211353864898769",
+   "instagram_id": "18602364061068763"
+  },
+  {
+   "id": 5566,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T06:09",
+   "titolo": "Appartamento all’asta a Marsciano, Frazione Migliano, Vocabolo Collebrano – piano terra, 4 locali",
+   "prezzo": "€ 48.000",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5566/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5566",
+   "facebook_id": "2180452009467287",
+   "instagram_id": "17948468466393155"
+  },
+  {
+   "id": 6538,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T06:14",
+   "titolo": "Attico Vendita Ferro di Cavallo",
+   "prezzo": "€ 339.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6538/copertina-0473f969af.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6538",
+   "facebook_id": "1854348169228546",
+   "instagram_id": "18185541820441154"
+  },
+  {
+   "id": 6616,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T06:19",
+   "titolo": "Appartamento Affitto Pretola Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6616/copertina-bc9bc705e9.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6616",
+   "facebook_id": "1207771238429631",
+   "instagram_id": "18122999687107726"
+  },
+  {
+   "id": 6362,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-20T06:24",
+   "titolo": "Appartamento all’asta a Marsciano, Via Roma – piano 1, 4 locali",
+   "prezzo": "€ 35.640",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6362/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6362",
+   "facebook_id": "1456978497506903",
+   "instagram_id": "17880608307587018"
+  },
+  {
+   "id": 6630,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2776881b9481692e96f346",
+   "data": "2026-12-20T06:32:43",
+   "titolo": "Appartamento 110 Mq con Terrazza – San Sisto, Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6630"
   }
  ],
  "versione": 7
