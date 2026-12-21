@@ -6284,6 +6284,115 @@
    "prezzo": "",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6630"
+  },
+  {
+   "id": 6653,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T15:55",
+   "titolo": "Vendita Villa Bifamiliare a Terni",
+   "prezzo": "€ 330.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6653/copertina-d376ef9975.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6653",
+   "facebook_id": "2607698886385250",
+   "instagram_id": "18121433048047721"
+  },
+  {
+   "id": 6651,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T16:00",
+   "titolo": "Vendita Appartamento Montelaguardia",
+   "prezzo": "€ 148.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6651/copertina-87822d2bb6.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6651",
+   "facebook_id": "1833246287896810",
+   "instagram_id": "18021128429968211"
+  },
+  {
+   "id": 6656,
+   "sei": "affitto-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T16:05",
+   "titolo": "Affitto Appartamento Zona Citta' Giardino",
+   "prezzo": "",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6656/copertina-6390c50570.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6656",
+   "facebook_id": "1885993462429519",
+   "instagram_id": "18121879874019128"
+  },
+  {
+   "id": 6648,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T16:09",
+   "titolo": "Affitto Appartamento Centro Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6648/copertina-abd62b9237.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6648",
+   "facebook_id": "1719502059850431",
+   "instagram_id": "18060371084811698"
+  },
+  {
+   "id": 5433,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T16:14",
+   "titolo": "Appartamento all’asta a Spoleto, Frazione Ancaiano – 5 locali",
+   "prezzo": "€ 16.200",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5433/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5433",
+   "facebook_id": "1651794789545384",
+   "instagram_id": "18477868684138540"
+  },
+  {
+   "id": 6641,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-21T16:18",
+   "titolo": "Vendita Via Staderini Terni Appartamento",
+   "prezzo": "€ 109.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6641/copertina-895071b5a3.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6641",
+   "facebook_id": "1722977496146475",
+   "instagram_id": "18119132762269706"
+  },
+  {
+   "id": 6441,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b295327ed223c8545235c0e",
+   "data": "2026-12-21T16:26:18",
+   "titolo": "Appartamento in villa in affitto Monteluce Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6441"
   }
  ],
  "versione": 7
