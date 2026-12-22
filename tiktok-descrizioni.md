@@ -1,13 +1,13 @@
-# TikTok del 21/12/2026
+# TikTok del 22/12/2026
 
-## Affitto Perugia
+## Asta Perugia
 
 ```
-🏠 Appartamento in villa in affitto Monteluce Perugia
-🔑 In affitto a Perugia: 
-3 locali · 1 bagno
-Annuncio di SINERGIE IMMOBILIARE
+🏠 Appartamento all’asta a Collazzone, Via Acquasanta – piano 2, 3 locali
+⚖️ All'asta a Collazzone: si parte € 21.060!
+3 locali · 101 m²
+Annuncio di AFFARI IN ASTA TERNI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6441) · link in bio
-#perugia #umbria #casainaffitto #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 5296) · link in bio
+#collazzone #umbria #asteimmobiliari #perugia #case
 ```
