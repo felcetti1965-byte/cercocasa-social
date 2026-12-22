@@ -6406,6 +6406,102 @@
    "prezzo": "€ 21.060",
    "comune": "Collazzone",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=5296"
+  },
+  {
+   "id": 6671,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:20",
+   "titolo": "Appartamento Vendita Zona Cospea",
+   "prezzo": "€ 70.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6671/copertina-0e87f2e23c.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6671",
+   "facebook_id": "1785392699225198",
+   "instagram_id": "18132477956297683"
+  },
+  {
+   "id": 6670,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:25",
+   "titolo": "Vendita Attico San Sisto",
+   "prezzo": "€ 260.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6670/copertina-dfffb6d602.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6670",
+   "facebook_id": "1488502100054178",
+   "instagram_id": "18135360569490028"
+  },
+  {
+   "id": 6647,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:30",
+   "titolo": "Affitto Appartamento Corso Bersaglieri Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6647/copertina-ab6952600a.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6647",
+   "facebook_id": "2258823858062824",
+   "instagram_id": "17923813836494628"
+  },
+  {
+   "id": 5350,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:35",
+   "titolo": "Casa indipendente all’asta a Bevagna, Via Alarico Palmieri – 7 locali",
+   "prezzo": "€ 91.800",
+   "comune": "Bevagna",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5350/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5350",
+   "facebook_id": "1389696789821272",
+   "instagram_id": "18087240266341891"
+  },
+  {
+   "id": 6669,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:40",
+   "titolo": "Vendita Appartamento Vicino al Centro Terni",
+   "prezzo": "€ 95.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6669/copertina-cd130e07fd.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6669",
+   "facebook_id": "1050528740703124",
+   "instagram_id": "18164128465518056"
+  },
+  {
+   "id": 6639,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-22T17:46",
+   "titolo": "Vendita Appartamento Zona Pallotta",
+   "prezzo": "€ 118.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6639/copertina-cb3c14f3bc.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6639",
+   "facebook_id": "29712636298375925",
+   "instagram_id": "18662518465056063"
   }
  ],
  "versione": 7
