@@ -6502,6 +6502,115 @@
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6639",
    "facebook_id": "29712636298375925",
    "instagram_id": "18662518465056063"
+  },
+  {
+   "id": 6668,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T05:55",
+   "titolo": "Appartamento Borgo Rivo Terni",
+   "prezzo": "€ 109.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6668/copertina-0c12dbeabc.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6668",
+   "facebook_id": "1712812430537887",
+   "instagram_id": "18076036709507862"
+  },
+  {
+   "id": 6680,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T06:00",
+   "titolo": "Loft unico nel suo genere - Un modo diverso di concepire gli spazi e l'abitare.",
+   "prezzo": "€ 230.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6680/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6680",
+   "facebook_id": "2060461514619851",
+   "instagram_id": "18436242400152761"
+  },
+  {
+   "id": 6645,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T06:04",
+   "titolo": "Affitto Appartamento Via Pinturicchio",
+   "prezzo": "€ 1.100/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6645/copertina-d55c538690.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6645",
+   "facebook_id": "1400824762020080",
+   "instagram_id": "18133398268883157"
+  },
+  {
+   "id": 5325,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T06:09",
+   "titolo": "Palazzo all’asta a Gualdo Cattaneo, Via Torino – 16 locali",
+   "prezzo": "€ 138.000",
+   "comune": "Gualdo Cattaneo",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5325/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5325",
+   "facebook_id": "1420520963306019",
+   "instagram_id": "18080529821785024"
+  },
+  {
+   "id": 6666,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T06:13",
+   "titolo": "Vendita Congiunta di 2 Appartamenti Via Mola di Bernardo a Terni",
+   "prezzo": "€ 190.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6666/copertina-232ec12a86.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6666",
+   "facebook_id": "1198525773119891",
+   "instagram_id": "18134283907868356"
+  },
+  {
+   "id": 6658,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-23T06:18",
+   "titolo": "Vendita Ex Frantoio San Marco Perugia",
+   "prezzo": "€ 195.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6658/copertina-c080c44e85.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6658",
+   "facebook_id": "1177688728089924",
+   "instagram_id": "18083462708739635"
+  },
+  {
+   "id": 5295,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2b68a5756c91db08ff7605",
+   "data": "2026-12-23T06:22:32",
+   "titolo": "Appartamento all’asta a Cannara, Via Amedeo di Savoia – 3 locali",
+   "prezzo": "€ 38.884",
+   "comune": "Cannara",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5295"
   }
  ],
  "versione": 7
