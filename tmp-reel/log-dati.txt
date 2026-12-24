@@ -1,0 +1,23 @@
+chiave presente: False
+ok 5350 Casa indipendente all’asta a Bevagna, Via Alarico Palmieri – 7 locali € 91.800 192 7 DIMORAMA PERUGIA 19
+ok 5176 Villa a schiera all’asta a Giano dell'Umbria, Via I Maggio – piano terra, 5 locali € 90.125 129 5 AFFARI IN ASTA TERNI 21
+ok 5573 Appartamento all’asta a Collazzone, Frazione Collepepe, Via Tiberina – piano 2, 3 locali € 55.468 72 3 DIMORAMA PERUGIA 21
+ok 6336 Casa indipendente all’asta a Nocera Umbra, Località Ponte Parrano – 5 locali € 54.450 127 5 DIMORAMA PERUGIA 20
+non piu online 5225
+non piu online 5224
+ok 5295 Appartamento all’asta a Cannara, Via Amedeo di Savoia – 3 locali € 38.884 76 3 AFFARI IN ASTA TERNI 21
+ok 5566 Appartamento all’asta a Marsciano, Frazione Migliano, Vocabolo Collebrano – piano terra, 4 locali € 48.000 63 4 DIMORAMA PERUGIA 23
+non piu online 4686
+non piu online 5205
+ok 5156 Appartamento all’asta a Foligno, Via del Roccolo – piano terra, 4 locali € 62.927 106 4 AFFARI IN ASTA TERNI 20
+ok 6362 Appartamento all’asta a Marsciano, Via Roma – piano 1, 4 locali € 35.640 74 4 DIMORAMA PERUGIA 23
+ok 6520 Vendita Appartamento Centro Perugia € 120.000 82 2 TEMPOCASA TRE ARCHI PERUGIA 12
+non piu online 6521
+ok 6639 Vendita Appartamento Zona Pallotta € 118.000 112 7 TEKNOMEDIARE ELCE 12
+ok 6626 Vendita Appartamento Via Briganti € 115.000 56 2 TEKNOMEDIA 4
+ok 6641 Vendita Via Staderini Terni Appartamento € 109.000 98  TECNOCASA VALENZA 13
+ok 6668 Appartamento Borgo Rivo Terni € 109.000 78  CLASSE A IMMOBILIARE DI FUSAROLI ELEONORA 17
+ok 6411 Appartamento Vendita Via Campania Terni € 109.000 94  AFFILIATO TECNOCASA: STUDIO COSPEA SAN GIOVANNI 10
+ok 6432 Appartamento Via Pacifici Terni € 110.000   GM SERVIZI IMMOBILIARI 6
+ok 6443 Vendita Appartamento Villa Pitignano Perugia € 135.000 130 4 STUDIO IMMOBILIARE STRATI 14
+ok 6606 Vendita Appartamento Via dei Lilla' Perugia € 125.000 80 3 TEMPOCASA TRE ARCHI PERUGIA 13
