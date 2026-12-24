@@ -6611,6 +6611,115 @@
    "prezzo": "€ 38.884",
    "comune": "Cannara",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=5295"
+  },
+  {
+   "id": 6682,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T05:50",
+   "titolo": "Vendita Appartamento Centro Storico Terni",
+   "prezzo": "€ 53.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6682/copertina-a8479f8f36.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6682",
+   "facebook_id": "40961570220156551",
+   "instagram_id": "18042275798893432"
+  },
+  {
+   "id": 6681,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T05:54",
+   "titolo": "Vendita Locale Commerciale Via dei Filosofi",
+   "prezzo": "€ 190.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6681/copertina-cb602806a5.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6681",
+   "facebook_id": "1640801964483893",
+   "instagram_id": "18137395727310987"
+  },
+  {
+   "id": 6686,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T05:59",
+   "titolo": "Limitrofo polo Ospedaliero universitario",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6686/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6686",
+   "facebook_id": "29919175004365506",
+   "instagram_id": "18450194656181635"
+  },
+  {
+   "id": 5283,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T06:04",
+   "titolo": "Castello all’asta a Massa Martana, Vocabolo Rocchette",
+   "prezzo": "€ 357.750",
+   "comune": "Massa Martana",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5283/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5283",
+   "facebook_id": "1503771598587802",
+   "instagram_id": "17930804601443322"
+  },
+  {
+   "id": 6663,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T06:08",
+   "titolo": "Vendita Appartamento Viale Turati Terni",
+   "prezzo": "€ 80.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6663/copertina-b260fe7ffc.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6663",
+   "facebook_id": "4647979122014289",
+   "instagram_id": "18115542545621048"
+  },
+  {
+   "id": 6679,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-24T06:13",
+   "titolo": "Bilocale zona Emisfero",
+   "prezzo": "€ 95.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6679/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6679",
+   "facebook_id": "1037228609435303",
+   "instagram_id": "18121535699100493"
+  },
+  {
+   "id": 6666,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2cb99d24400e6522e6d2bc",
+   "data": "2026-12-24T06:20:17",
+   "titolo": "Vendita Congiunta di 2 Appartamenti Via Mola di Bernardo a Terni",
+   "prezzo": "€ 190.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6666"
   }
  ],
  "versione": 7

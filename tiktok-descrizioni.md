@@ -1,13 +1,13 @@
-# TikTok del 23/12/2026
+# TikTok del 24/12/2026
 
-## Asta Perugia
+## Vendita Terni
 
 ```
-🏠 Appartamento all’asta a Cannara, Via Amedeo di Savoia – 3 locali
-⚖️ All'asta a Cannara: si parte € 38.884!
-3 locali · 76 m²
-Annuncio di AFFARI IN ASTA TERNI
+🏠 Vendita Congiunta di 2 Appartamenti Via Mola di Bernardo a Terni
+🏠 Nuova in vendita a Terni: € 190.000
+3 locali · 3 bagni · 200 m²
+Annuncio di TECNORETE CESURE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 5295) · link in bio
-#cannara #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6666) · link in bio
+#terni #umbria #casainvendita #case #immobiliare
 ```
