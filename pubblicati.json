@@ -6720,6 +6720,113 @@
    "prezzo": "€ 190.000",
    "comune": "Terni",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6666"
+  },
+  {
+   "id": 6661,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-25T05:58",
+   "titolo": "Vendita Casa Indipendente Collestatte",
+   "prezzo": "€ 89.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6661/copertina-7bb182e977.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6661",
+   "facebook_id": "1945225229833015",
+   "instagram_id": "18113637464569358"
+  },
+  {
+   "id": 6638,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-25T06:03",
+   "titolo": "Vendita Bilocale Ponte San Giovanni",
+   "prezzo": "€ 75.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6638/copertina-368ea6ef9f.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6638",
+   "facebook_id": "2283572705551656",
+   "instagram_id": "18188723734430313"
+  },
+  {
+   "id": 6644,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook"
+   ],
+   "data": "2026-12-25T06:07",
+   "titolo": "Affitto Appartamento Via Baldeschi Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6644/copertina-27af2864f1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6644",
+   "facebook_id": "1448045635069620"
+  },
+  {
+   "id": 5434,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-25T06:12",
+   "titolo": "Appartamento all’asta a Marsciano, Località Papiano, Vocabolo Casenove – 6 locali",
+   "prezzo": "€ 29.236",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5434/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5434",
+   "facebook_id": "1759494765604569",
+   "instagram_id": "18233045707332259"
+  },
+  {
+   "id": 6640,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-25T06:17",
+   "titolo": "Vendita Villa a Schiera Zona Ospedale Terni",
+   "prezzo": "€ 119.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6640/copertina-b7b520f0c7.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6640",
+   "facebook_id": "1918331712527011",
+   "instagram_id": "17975166996206340"
+  },
+  {
+   "id": 6635,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-25T06:22",
+   "titolo": "Perugia - Sant'Egidio - Trilocale con Terrazzo e Garage",
+   "prezzo": "€ 136.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6635/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6635",
+   "facebook_id": "2836841176711229",
+   "instagram_id": "18083636819422807"
+  },
+  {
+   "id": 6635,
+   "tt": "vendita-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2e0db68b1ed8474b0c5698",
+   "data": "2026-12-25T06:31:22",
+   "titolo": "Perugia - Sant'Egidio - Trilocale con Terrazzo e Garage",
+   "prezzo": "€ 136.000",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6635"
   }
  ],
  "versione": 7
