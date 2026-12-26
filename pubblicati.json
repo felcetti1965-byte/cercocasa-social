@@ -6827,6 +6827,115 @@
    "prezzo": "€ 136.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6635"
+  },
+  {
+   "id": 6659,
+   "sei": "vendita-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T05:58",
+   "titolo": "Vendita Locale Commerciale in Centro Terni",
+   "prezzo": "€ 45.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6659/copertina-537c9b4eeb.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6659",
+   "facebook_id": "30123558830574029",
+   "instagram_id": "17918717769487200"
+  },
+  {
+   "id": 6580,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T06:02",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione in Classe A",
+   "prezzo": "€ 115.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6580/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6580",
+   "facebook_id": "1877522516824885",
+   "instagram_id": "18589506508078089"
+  },
+  {
+   "id": 6674,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T06:07",
+   "titolo": "Affitto Ufficio Colle Umberto Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6674/copertina-6f6bdf49fe.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6674",
+   "facebook_id": "1551591496934172",
+   "instagram_id": "18136213867840692"
+  },
+  {
+   "id": 6331,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T06:12",
+   "titolo": "Casa indipendente all’asta a Sellano, Località Le Terne – 6 locali",
+   "prezzo": "€ 27.750",
+   "comune": "Sellano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6331/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6331",
+   "facebook_id": "2271055063755808",
+   "instagram_id": "18224596336360488"
+  },
+  {
+   "id": 6657,
+   "sei": "vendita-terni-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T06:17",
+   "titolo": "Vendita Box Auto Piazza delle Arti Terni",
+   "prezzo": "€ 16.000",
+   "comune": "Terni",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6657/copertina-403209ca59.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6657",
+   "facebook_id": "1184407840739050",
+   "instagram_id": "18039314390883336"
+  },
+  {
+   "id": 6581,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-26T06:21",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione con Doppia Terrazza",
+   "prezzo": "€ 120.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6581/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6581",
+   "facebook_id": "1511668347582717",
+   "instagram_id": "18134389765878587"
+  },
+  {
+   "id": 6686,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b2f5eb93a60862eb28f9d0e",
+   "data": "2026-12-26T06:29:16",
+   "titolo": "Limitrofo polo Ospedaliero universitario",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6686"
   }
  ],
  "versione": 7
