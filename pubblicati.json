@@ -6936,6 +6936,115 @@
    "prezzo": "",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6686"
+  },
+  {
+   "id": 6578,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T05:52",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione con Doppia Terrazza",
+   "prezzo": "€ 115.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6578/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6578",
+   "facebook_id": "1507745767996042",
+   "instagram_id": "18032626949936431"
+  },
+  {
+   "id": 6667,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T05:56",
+   "titolo": "Stanza in Affitto Monteluce",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6667/copertina-73dc1f81c8.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6667",
+   "facebook_id": "1867552081246451",
+   "instagram_id": "18203321866388871"
+  },
+  {
+   "id": 5276,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T06:02",
+   "titolo": "Appartamento all’asta a Spoleto, Via G. Marconi – 6 locali",
+   "prezzo": "€ 61.875",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5276/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5276",
+   "facebook_id": "29873837918942613",
+   "instagram_id": "17982384033188092"
+  },
+  {
+   "id": 6579,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T06:07",
+   "titolo": "Luminoso Trilocale di Nuova Costruzione in Classe A",
+   "prezzo": "€ 168.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6579/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6579",
+   "facebook_id": "1646674773403468",
+   "instagram_id": "18115971401187356"
+  },
+  {
+   "id": 6660,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T06:12",
+   "titolo": "Affitto Locale Commerciale San Sisto",
+   "prezzo": "€ 1.500/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6660/copertina-bf269f1bf4.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6660",
+   "facebook_id": "2225636091724482",
+   "instagram_id": "18135176677892812"
+  },
+  {
+   "id": 6415,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-27T06:16",
+   "titolo": "Villa all’asta a Trevi, Via Monte Bianco – 16 locali",
+   "prezzo": "€ 310.381",
+   "comune": "Trevi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6415/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6415",
+   "facebook_id": "1069848912808647",
+   "instagram_id": "17916266655307811"
+  },
+  {
+   "id": 6610,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b30ae7a126a178d7f92d837",
+   "data": "2026-12-27T06:21:50",
+   "titolo": "Apri le porte al tuo prossimo successo nella ristorazione: 300 mq pronti per lavorare da subito.",
+   "prezzo": "€ 3.000/mese",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6610"
   }
  ],
  "versione": 7
