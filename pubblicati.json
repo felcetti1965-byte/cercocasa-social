@@ -7045,6 +7045,115 @@
    "prezzo": "€ 3.000/mese",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6610"
+  },
+  {
+   "id": 6576,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T05:56",
+   "titolo": "Luminoso Trilocale di Nuova Costruzione in Classe A",
+   "prezzo": "€ 160.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6576/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6576",
+   "facebook_id": "1548023520548743",
+   "instagram_id": "18153519736571599"
+  },
+  {
+   "id": 6650,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T06:01",
+   "titolo": "Affitto Locale Commerciale Settevalli Perugia",
+   "prezzo": "€ 1.800/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6650/copertina-d4f599be73.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6650",
+   "facebook_id": "2470644393672581",
+   "instagram_id": "18228687586351375"
+  },
+  {
+   "id": 4905,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T06:05",
+   "titolo": "Villa a schiera all’asta a Giano dell'Umbria, Via I Maggio – piano terra, 5 locali",
+   "prezzo": "€ 90.125",
+   "comune": "Giano dell'Umbria",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4905/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4905",
+   "facebook_id": "29830069766625053",
+   "instagram_id": "18493798750118759"
+  },
+  {
+   "id": 6577,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T06:10",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione in Classe A",
+   "prezzo": "€ 110.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6577/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6577",
+   "facebook_id": "1577587972103497",
+   "instagram_id": "17922914655492943"
+  },
+  {
+   "id": 6646,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T06:15",
+   "titolo": "Affitto Bilocale Centro Storico Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6646/copertina-6e22acaefd.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6646",
+   "facebook_id": "1098444803214207",
+   "instagram_id": "17976202367961482"
+  },
+  {
+   "id": 5274,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-28T06:20",
+   "titolo": "Appartamento all’asta a Foligno, Frazione Annifo – 6 locali",
+   "prezzo": "€ 34.425",
+   "comune": "Foligno",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5274/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5274",
+   "facebook_id": "1693183198939016",
+   "instagram_id": "17931143829202695"
+  },
+  {
+   "id": 5156,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b3200ff0ae954abcef64179",
+   "data": "2026-12-28T06:26:12",
+   "titolo": "Appartamento all’asta a Foligno, Via del Roccolo – piano terra, 4 locali",
+   "prezzo": "€ 62.927",
+   "comune": "Foligno",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5156"
   }
  ],
  "versione": 7
