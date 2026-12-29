@@ -7154,6 +7154,115 @@
    "prezzo": "€ 62.927",
    "comune": "Foligno",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=5156"
+  },
+  {
+   "id": 6690,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:01",
+   "titolo": "Perugia – Via Oberdan | Elegante Appartamento su Due Livelli nel Cuore del Centro Storico",
+   "prezzo": "€ 280.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6690/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6690",
+   "facebook_id": "1661177358567548",
+   "instagram_id": "18112139993376436"
+  },
+  {
+   "id": 6642,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:06",
+   "titolo": "Monolocale in Affitto Piazza Lupattelli Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6642/copertina-387a063dfd.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6642",
+   "facebook_id": "1720300139748486",
+   "instagram_id": "17975290695204335"
+  },
+  {
+   "id": 3669,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:11",
+   "titolo": "Appartamento all’asta a Spoleto, Vicolo S. Filippo – piano 3, 3 locali",
+   "prezzo": "€ 63.000",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/3669/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=3669",
+   "facebook_id": "1163854042917765",
+   "instagram_id": "18615361078069244"
+  },
+  {
+   "id": 6688,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:15",
+   "titolo": "Monteluce – Villa Indipendente al Grezzo su Lotto di Circa 3.500 Mq",
+   "prezzo": "€ 299.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6688/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6688",
+   "facebook_id": "2241616179757668",
+   "instagram_id": "18129155182835219"
+  },
+  {
+   "id": 6634,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:20",
+   "titolo": "Bilocale Piano Alto arredato Disponibile dal 01.02.27",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6634/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6634",
+   "facebook_id": "1177491668389831",
+   "instagram_id": "18061074677815186"
+  },
+  {
+   "id": 4904,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-29T06:25",
+   "titolo": "Appartamento all’asta a Marsciano, Via Dalmazia – piano 1, 6 locali",
+   "prezzo": "€ 112.950",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/4904/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=4904",
+   "facebook_id": "1911310463635659",
+   "instagram_id": "18003765302828102"
+  },
+  {
+   "id": 6415,
+   "tt": "asta-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b3353cb224bee09e93c2ab8",
+   "data": "2026-12-29T06:31:42",
+   "titolo": "Villa all’asta a Trevi, Via Monte Bianco – 16 locali",
+   "prezzo": "€ 310.381",
+   "comune": "Trevi",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6415"
   }
  ],
  "versione": 7
