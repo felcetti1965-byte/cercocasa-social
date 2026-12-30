@@ -109,7 +109,7 @@ Pubblica ogni mattina verso le 8 (ora italiana). Per cambiarlo, modifica la riga
 
 ## Situazione dal 19/11/2026
 - Facebook e Instagram: 6 post al giorno (vendita, affitto, asta a Terni e Perugia). Facebook quadrato 1080x1080, Instagram Reel verticale 1080x1920.
-- TikTok: 1 video al giorno, ogni giorno un tipo diverso (rotazione sui 6 slot). Grafica = la stessa gabbia dei post (TIKTOK_STILE=gabbia), in verticale, con sigla, sottotitoli abbinati alle foto, QR e chiusura.
+- TikTok: 1 video al giorno, ogni giorno un tipo diverso (rotazione sui 6 slot). Grafica = la stessa gabbia dei post (TIKTOK_STILE=gabbia), in verticale, SENZA sigla (dal 30/12/2026: parte subito con IN VENDITA/IN AFFITTO grande e il titolo; per tornare alla sigla SIGLA_APERTURA=si), sottotitoli abbinati alle foto, QR e chiusura.
 - Altri stili TikTok rimasti nel codice: TIKTOK_STILE=editoriale (stile Trebbi), tour, voce.
 - Le richieste al sito sono rallentate (0,7 s) per non far scattare fail2ban sui server di GitHub.
 

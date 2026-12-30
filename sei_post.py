@@ -37,6 +37,11 @@ MAX_FOTO = 9                 # foto dell'annuncio scaricate
 MIN_FOTO = 3                 # sotto questo numero l'annuncio viene saltato
 MAX_FRASI = 8                # frasi dette dalla voce (una foto per frase)
 APERTURA_VELOCITA = 2.5      # la sigla di apertura (8 s) dura circa 3 s
+# dal 30/12/2026 i video partono SUBITO con IN VENDITA / IN AFFITTO grande e il titolo (gancio), senza sigla:
+# con la sigla i primi 3-5 secondi erano solo logo e su Facebook i reel non avevano visualizzazioni.
+# Per tornare a prima: variabile SIGLA_APERTURA=si
+CON_SIGLA = os.environ.get("SIGLA_APERTURA", "no") == "si"
+GANCIO_MS = 2600             # quanto resta il gancio a tutto schermo
 CANDIDATI = 15               # annunci di riserva per ogni tipo
 
 SLOT = [  # (nome, tipo, città, pagina del sito)
@@ -414,6 +419,8 @@ def video_post(browser, s, cartella, foto, con_facebook=True):
     dati = dati_post(s, [x["photo"] for x in scene])
     dati.update(scenes=scene, captions=didascalie, total=totale)
     dati["accent"], dati["onAccent"] = colore_del_giorno(s.get("slot"))
+    if not CON_SIGLA:
+        dati["subito"], dati["hook"] = True, {"dur": GANCIO_MS}
     # ultima scena: QR che apre direttamente l'annuncio + codice da cercare sul sito
     import qrcode
     qr = cartella / "qr.png"
@@ -998,7 +1005,7 @@ def video_tiktok(browser, s, cartella, foto):
         foto = foto_senza_filigrana(foto, cartella)
         _, reel, audio, _, cop_reel = video_post(browser, s, cartella, foto, con_facebook=False)
         out = monta(reel, audio, s, cs.USCITA / f"{s['slot']}-tiktok.mp4", verticale=True)
-        if cop_reel and Path(cop_reel).exists():     # copertina = foto dell'immobile con titolo e prezzo, non la sigla
+        if CON_SIGLA and cop_reel and Path(cop_reel).exists():     # copertina = foto dell'immobile con titolo e prezzo, non la sigla
             try:
                 shutil.move(str(con_copertina_iniziale(out, cop_reel)), str(out))
             except Exception as e:
@@ -1111,6 +1118,14 @@ def monta(post, audio, s, destinazione, verticale):
         corpo = f"scale={W}:{W},{fine}"
         chiusura = (f"[3:v]scale={W}:1920,split[ca][cb];[ca]crop={W}:{W}:0:300[cbg];"
                     f"[cb]scale=918:1632,crop=918:{W}:0:270[cfg];[cbg][cfg]overlay=81:0,{fine}[v2]")
+    if not CON_SIGLA:     # niente sigla: si parte subito dall'annuncio
+        filtro = (f"[0:v]{corpo}[v1];{chiusura.replace('[3:v]', '[2:v]')};"
+                  f"[1:a]{stereo}[a1];[2:a]{stereo}[a2];[v1][a1][v2][a2]concat=n=2:v=1:a=1[v][a]")
+        cs.ff("-i", post, "-i", audio, "-i", cs.SIGLE / "chiusura.mp4",
+              "-filter_complex", filtro, "-map", "[v]", "-map", "[a]",
+              "-c:v", "libx264", "-profile:v", "main", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+              "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", destinazione)
+        return destinazione
     filtro = (f"[0:v]{apertura}[v0];[1:v]{corpo}[v1];{chiusura};"
               f"[0:a]{stereo}[a0];[2:a]{stereo}[a1];[3:a]{stereo}[a2];"
               f"[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]")
@@ -1158,6 +1173,8 @@ def copertina_tiktok_ms():
 
 def tempo_copertina():
     """millisecondo del video in cui c'è la copertina dell'annuncio (dopo la sigla iniziale)"""
+    if not CON_SIGLA:     # niente sigla: copertina = primo fotogramma con il gancio (IN VENDITA + titolo + prezzo)
+        return 300
     return int((durata(apertura_breve()) * 1000) + COPERTINA_MS + 400)
 
 

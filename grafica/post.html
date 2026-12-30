@@ -94,6 +94,20 @@ html.q,html.q body{height:1080px}
 .q .qrcard img{width:250px;height:250px}
 .q .qrcard .qrcode{font-size:36px}
 .q .qrcard .qrsite{font-size:20px}
+
+/* gancio iniziale (SUBITO): niente sigla, dal primo fotogramma IN VENDITA / IN AFFITTO enorme + titolo,
+   tutto il post già al suo posto (chi scorre capisce in mezzo secondo cosa sta guardando) */
+.subito .ease{animation-delay:0ms!important;animation-duration:1ms!important}
+.subito .price-wrap{animation:none!important}
+.hook{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:0 48px;text-align:center;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.55) 35%,rgba(0,0,0,.55) 65%,rgba(0,0,0,.05) 100%)}
+.hook .hb{font-family:Oswald;font-weight:700;font-size:150px;line-height:.95;letter-spacing:.02em;background:var(--badgeBg);color:var(--badgeFg);padding:18px 48px 26px;border-radius:28px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.hook .ht{font-family:Oswald;font-weight:700;font-size:78px;line-height:1.05;text-transform:uppercase;color:#FFFFFF;text-shadow:0 4px 18px rgba(0,0,0,.6);max-width:960px}
+.hook .hp{font-family:Oswald;font-weight:700;font-size:72px;color:#FFFFFF;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+.q .hook .hb{font-size:110px;padding:12px 36px 18px}
+.q .hook .ht{font-size:58px}
+.q .hook .hp{font-size:54px}
+.q .hook{gap:18px}
+@keyframes hookOut{from{opacity:1}to{opacity:0}}
 </style>
 </head>
 <body>
@@ -115,6 +129,7 @@ const THEMES={
 const P=window.POST;
 if(P.vertical)document.documentElement.classList.add('v');
 if(P.square)document.documentElement.classList.add('q');
+if(P.subito)document.documentElement.classList.add('subito');
 if(P.square&&P.titleShort)P.title=P.titleShort;   // quadrato: titolo corto
 const T=Object.assign({},THEMES[P.theme]);
 // colore del giorno (cambia ogni mattina come nel sistema di prima): testo bianco o scuro secondo il contrasto
@@ -138,9 +153,10 @@ el.innerHTML=`
 <div class="main">
   <div class="photo ease">
     <div class="photo-inner" style="animation-duration:${TOTAL}ms">${photos.length?SCENES.map((sc,i)=>`<img src="${sc.photo}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:${['50% 50%','30% 40%','70% 40%','50% 70%'][i%4]};animation:${i?`photoSwap 450ms ${sc.start}ms both,`:''}kenburns ${(sc.dur||TOTAL)+600}ms ${sc.start}ms linear both">`).join(''):`<svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v12H3z"></path><circle cx="12" cy="13.5" r="3.5"></circle></svg><span>FOTO DELL’ANNUNCIO</span>`}</div>
-    <span class="badge ease">${P.badge}</span>
+    <span class="badge${P.hook?'':' ease'}" style="${P.hook?`animation:fromLeft 450ms ${P.hook.dur}ms both`:''}">${P.badge}</span>
     <span class="chip ease">${P.city}</span>
     ${P.qr?`<div class="qrcard" style="animation:qrIn 500ms ${P.qr.start+200}ms both"><img src="${P.qr.img}" alt=""><span class="qrcode">Codice ${P.qr.code}</span><span class="qrsite">Link nella bio · cercocasaumbria.it</span></div>`:''}
+    ${P.hook?`<div class="hook" style="animation:hookOut 350ms ${P.hook.dur}ms forwards"><span class="hb">${P.badge}</span><span class="ht" style="${P.title.length>50?'font-size:'+(P.square?44:60)+'px':''}">${P.title}</span></div>`:''}
     ${(P.captions||SCENES).filter(sc=>sc.text).map(sc=>`<span class="phrase" style="animation:phraseIn 420ms ${sc.start+150}ms both,phraseOut 300ms ${sc.start+sc.dur-250}ms forwards">${sc.text}</span>`).join('')}
   </div>
   <div class="card ease"><div class="price-wrap" style="display:flex;align-items:baseline;gap:14px">${P.pre?`<span class="pre">${P.pre}</span>`:''}<span class="price" id="price">${P.price}</span>${P.suf?`<span class="suf">${P.suf}</span>`:''}</div></div>
@@ -154,9 +170,9 @@ el.innerHTML=`
 const target=parseInt(P.price.replace(/\D/g,''),10)||0;
 const fmt=n=>'€ '+n.toLocaleString('it-IT');
 window.seek=function(ms){
-  document.getAnimations().forEach(a=>{a.pause();a.currentTime=ms});
+  document.getAnimations().forEach(a=>{a.pause();a.currentTime=P.subito?ms+5:ms});  // subito: già tutto al suo posto dal fotogramma 0
   if(!isNaN(target)&&target>0){
-    const k=Math.min(1,Math.max(0,(ms-1000)/1000));
+    const k=P.subito?1:Math.min(1,Math.max(0,(ms-1000)/1000));
     const e=1-Math.pow(1-k,3);
     let v=Math.round(target*e);
     v=k>=1?target:Math.round(v/ (target>=10000?10:1))*(target>=10000?10:1);
