@@ -1,13 +1,13 @@
-# TikTok del 29/12/2026
+# TikTok del 30/12/2026
 
-## Asta Perugia
+## Vendita Terni
 
 ```
-🏠 Villa all’asta a Trevi, Via Monte Bianco – 16 locali
-⚖️ All'asta a Trevi: si parte € 310.381!
-16 locali · 404 m²
-Annuncio di DIMORAMA PERUGIA
+🏠 Vendita Villa Bifamiliare a Terni
+🏡 Villa a Terni a € 330.000
+5 locali · 2 bagni · 200 m²
+Annuncio di FUTURO IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6415) · link in bio
-#trevi #umbria #asteimmobiliari #perugia #case
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6653) · link in bio
+#terni #umbria #casainvendita #case #immobiliare
 ```

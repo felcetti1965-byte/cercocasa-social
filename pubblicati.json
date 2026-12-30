@@ -7263,6 +7263,115 @@
    "prezzo": "€ 310.381",
    "comune": "Trevi",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6415"
+  },
+  {
+   "id": 6654,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T05:57",
+   "titolo": "Appartamento Vendita Via XX Settembre Perugia",
+   "prezzo": "€ 169.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6654/copertina-02dff77c7d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6654",
+   "facebook_id": "1828126018446175",
+   "instagram_id": "18134153290951523"
+  },
+  {
+   "id": 6587,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T06:02",
+   "titolo": "Affitto Bilocale Centro Storico Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6587/copertina-fa44882724.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6587",
+   "facebook_id": "1187729710297875",
+   "instagram_id": "17925794562520595"
+  },
+  {
+   "id": 3406,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T06:06",
+   "titolo": "Appartamento all’asta a Spoleto, Valle San Martino – 3 locali",
+   "prezzo": "€ 33.750",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/3406/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=3406",
+   "facebook_id": "2629985807477245",
+   "instagram_id": "18114796520198007"
+  },
+  {
+   "id": 6691,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T06:12",
+   "titolo": "Perugia - Monteluce - Trilocale Panoramico con Terrazzo",
+   "prezzo": "€ 188.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6691/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6691",
+   "facebook_id": "1757103995931781",
+   "instagram_id": "17960838471342967"
+  },
+  {
+   "id": 6607,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T06:16",
+   "titolo": "Affitto Bilocale Via Elvira Castel del Piano",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6607/copertina-2ed7e49e0d.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6607",
+   "facebook_id": "1183167284093482",
+   "instagram_id": "18001513592838005"
+  },
+  {
+   "id": 3589,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-30T06:21",
+   "titolo": "Appartamento all’asta a Spoleto, Frazione Santa Croce – 4 locali",
+   "prezzo": "€ 17.250",
+   "comune": "Spoleto",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/3589/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=3589",
+   "facebook_id": "1176781451943148",
+   "instagram_id": "18194878300410630"
+  },
+  {
+   "id": 6653,
+   "tt": "vendita-terni",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b34a4d69dabb61d670d5a6e",
+   "data": "2026-12-30T06:29:45",
+   "titolo": "Vendita Villa Bifamiliare a Terni",
+   "prezzo": "€ 330.000",
+   "comune": "Terni",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6653"
   }
  ],
  "versione": 7
