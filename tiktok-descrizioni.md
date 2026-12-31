@@ -1,13 +1,13 @@
-# TikTok del 30/12/2026
+# TikTok del 31/12/2026
 
-## Vendita Terni
+## Vendita Perugia
 
 ```
-🏠 Vendita Villa Bifamiliare a Terni
-🏡 Villa a Terni a € 330.000
-5 locali · 2 bagni · 200 m²
-Annuncio di FUTURO IMMOBILIARE
+🏠 Perugia – Via Oberdan | Elegante Appartamento su Due Livelli nel Cuore del Centro Storico
+🏠 Nuova in vendita a Perugia: € 280.000
+4 locali · 2 bagni · 145 m²
+Annuncio di IMMOBILIARE TREBBI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6653) · link in bio
-#terni #umbria #casainvendita #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6690) · link in bio
+#perugia #umbria #casainvendita #case #immobiliare
 ```

@@ -7372,6 +7372,115 @@
    "prezzo": "€ 330.000",
    "comune": "Terni",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6653"
+  },
+  {
+   "id": 6675,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T05:50",
+   "titolo": "Appartamento Vendita Via Campo di Marte",
+   "prezzo": "€ 110.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6675/copertina-9573ddf845.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6675",
+   "facebook_id": "2451550085659663",
+   "instagram_id": "18126770360075450"
+  },
+  {
+   "id": 6540,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T05:55",
+   "titolo": "Affitto Appartamento Centro Perugia",
+   "prezzo": "€ 1.100/mese",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6540/copertina-72a6e118ff.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6540",
+   "facebook_id": "1719874123121728",
+   "instagram_id": "18137395366691603"
+  },
+  {
+   "id": 6701,
+   "sei": "asta-terni",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T05:59",
+   "titolo": "Terreno all’asta a Castel Viscardo",
+   "prezzo": "€ 138.566",
+   "comune": "Castel Viscardo",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6701/asta-1.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6701",
+   "facebook_id": "2252417252290804",
+   "instagram_id": "18111242744338652"
+  },
+  {
+   "id": 5575,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T06:05",
+   "titolo": "Appartamento all’asta a Bevagna, Via Flaminia – 6 locali",
+   "prezzo": "€ 148.500",
+   "comune": "Bevagna",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5575/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5575",
+   "facebook_id": "2370617723726549",
+   "instagram_id": "18235315441330955"
+  },
+  {
+   "id": 6655,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T06:09",
+   "titolo": "Vendita Tabaccheria Ponte Felcino",
+   "prezzo": "€ 159.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6655/copertina-384a11f273.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6655",
+   "facebook_id": "1659378769560001",
+   "instagram_id": "18124277924588637"
+  },
+  {
+   "id": 6433,
+   "sei": "affitto-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2026-12-31T06:14",
+   "titolo": "Affitto Appartamento San Martino in Campo",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6433/copertina-37258b7daa.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6433",
+   "facebook_id": "30216551411362523",
+   "instagram_id": "18225073594357549"
+  },
+  {
+   "id": 6690,
+   "tt": "vendita-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b35f490d45f7626f930727b",
+   "data": "2026-12-31T06:22:11",
+   "titolo": "Perugia – Via Oberdan | Elegante Appartamento su Due Livelli nel Cuore del Centro Storico",
+   "prezzo": "€ 280.000",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6690"
   }
  ],
  "versione": 7
