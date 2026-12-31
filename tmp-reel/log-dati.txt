@@ -1,0 +1,57 @@
+chiave presente: False
+ok 5283 Castello all’asta a Massa Martana, Vocabolo Rocchette € 357.750 550 50 DIMORAMA PERUGIA 8
+ok 5575 Appartamento all’asta a Bevagna, Via Flaminia – 6 locali € 148.500 263 6 DIMORAMA PERUGIA 21
+ok 6415 Villa all’asta a Trevi, Via Monte Bianco – 16 locali € 310.381 404 16 DIMORAMA PERUGIA 24
+ok 4904 Appartamento all’asta a Marsciano, Via Dalmazia – piano 1, 6 locali € 112.950 217 6 DIMORAMA PERUGIA 23
+ok 3589 Appartamento all’asta a Spoleto, Frazione Santa Croce – 4 locali € 17.250 75 4 DIMORAMA PERUGIA 18
+ok 3406 Appartamento all’asta a Spoleto, Valle San Martino – 3 locali € 33.750 103 3 DIMORAMA PERUGIA 27
+ok 3669 Appartamento all’asta a Spoleto, Vicolo S. Filippo – piano 3, 3 locali € 63.000 88 3 DIMORAMA PERUGIA 23
+ok 5274 Appartamento all’asta a Foligno, Frazione Annifo – 6 locali € 34.425 206 6 DIMORAMA PERUGIA 18
+ok 5276 Appartamento all’asta a Spoleto, Via G. Marconi – 6 locali € 61.875 110 6 DIMORAMA PERUGIA 17
+ok 5434 Appartamento all’asta a Marsciano, Località Papiano, Vocabolo Casenove – 6 locali € 29.236 101 6 DIMORAMA PERUGIA 18
+ok 5325 Palazzo all’asta a Gualdo Cattaneo, Via Torino – 16 locali € 138.000 383 16 DIMORAMA PERUGIA 17
+ok 5433 Appartamento all’asta a Spoleto, Frazione Ancaiano – 5 locali € 16.200 143 5 DIMORAMA PERUGIA 24
+ok 6306 Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali € 81.230 264 10 AFFARI IN ASTA TERNI 22
+ok 5401 Appartamento all’asta a Foligno, Via Fiamenga – 2 locali € 75.723 54 2 AFFARI IN ASTA TERNI 22
+ok 6240 Appartamento all’asta a Spoleto, Frazione Valle San Martino – 4 locali € 9.088 67 4 DIMORAMA PERUGIA 3
+ok 6433 Affitto Appartamento San Martino in Campo  60 2 ROBERTA SOLUZIONI IMMOBILIARI 1
+ok 6540 Affitto Appartamento Centro Perugia € 1.100/mese 86  SAIONI L'IMMOBILIARE 1
+ok 6607 Affitto Bilocale Via Elvira Castel del Piano  65  CASAPOLIS SERVIZI IMMOBILIARI 9
+ok 6587 Affitto Bilocale Centro Storico Perugia  45  QUALITY LIVING IMMOBILIARE 9
+ok 6634 Bilocale Piano Alto arredato Disponibile dal 01.02.27   2 IMMOBILIARE TREBBI 22
+ok 6642 Monolocale in Affitto Piazza Lupattelli Perugia  30 1 QUALITY LIVING IMMOBILIARE 5
+ok 6646 Affitto Bilocale Centro Storico Perugia  54  QUALITY LIVING IMMOBILIARE 5
+ok 6644 Affitto Appartamento Via Baldeschi Perugia  50 2 CASAPOLIS SERVIZI IMMOBILIARI 7
+ok 6645 Affitto Appartamento Via Pinturicchio € 1.100/mese 100  QUALITY LIVING IMMOBILIARE 9
+ok 6647 Affitto Appartamento Corso Bersaglieri Perugia  60 3 QUALITY LIVING IMMOBILIARE 10
+ok 6648 Affitto Appartamento Centro Perugia  53 3 QUALITY LIVING IMMOBILIARE 11
+ok 6656 Affitto Appartamento Zona Citta' Giardino  95  GM SERVIZI IMMOBILIARI 6
+ok 6630 Appartamento 110 Mq con Terrazza – San Sisto, Perugia  110 4 SINERGIE IMMOBILIARE 40
+non piu online 6616
+ok 6619 Affitto Appartamento Monteluce  85  QUALITY LIVING IMMOBILIARE 12
+ok 6620 Affitto Appartamento Via Pinturicchio € 1.000/mese 90  QUALITY LIVING IMMOBILIARE 5
+ok 6588 Appartamento Affitto Traversa Corso Garibaldi Perugia  90 2 QUALITY LIVING IMMOBILIARE 12
+ok 6609 Affitto Appartamento Centro Storico Perugia  110 2 MEDIOCASA CENTRO STORICO 11
+ok 6395 Appartamento Affitto Villa Pitignano  126  TECNOCASA PONTE SAN GIOVANNI 2
+ok 6446 Affitto Bilocale Centro Storico Perugia  45 3 CASAPOLIS SERVIZI IMMOBILIARI 6
+non piu online 6429
+ok 6428 Appartamento in Affitto a Pretola  55  TECNOCASA PONTE SAN GIOVANNI 14
+ok 6427 Appartamento Affitto Pieve di Campo € 1.000/mese 100  TECNOCASA PONTE SAN GIOVANNI 16
+ok 6431 Appartamento Affitto Zona Universitaria  95 3 QUALITY LIVING IMMOBILIARE 10
+ok 6430 Appartamento in Affitto Centro Storico Perugia  60 4 QUALITY LIVING IMMOBILIARE 10
+ok 6439 Affitto Appartamento Via Benedetta Perugia € 1.000/mese 95 5 QUALITY LIVING IMMOBILIARE 3
+non piu online 6372
+non piu online 6407
+ok 6396 Affitto Appartamento Villa Pitignano  125 3 TECNOCASA PONTE SAN GIOVANNI 3
+non piu online 6265
+non piu online 5678
+ok 5683 Appartamento Affitto Ponte San Giovanni  101  TECNOCASA PONTE SAN GIOVANNI 10
+ok 5711 Affitto Via Bonazzi Centro Storico Perugia € 1.200/mese   SFERA IMMOBILIARE 8
+ok 5723 Appartamento Affitto Semicentro Perugia € 1.300/mese 125 5 ORSINI-RE SERVIZI IMMOBILIARI 8
+ok 6448 Affito Stanze in Appartamento Terni  120  GM SERVIZI IMMOBILIARI 4
+ok 6308 Bilocale Affitto Borgo Rivo Terni  56  FUTURO IMMOBILIARE 2
+ok 6273 Affitto Locale Commerciale Centro Storico Terni € 2.000/mese 138  DALMAZIA IMMOBILIARE 7
+ok 5715 Affitto Appartamento Via degli Oleandri Terni  55  GM SERVIZI IMMOBILIARI 8
+non piu online 5600
+ok 5587 Bilocale Affitto a Cospea  45  GM SERVIZI IMMOBILIARI 5
+ok 5552 Affitto Locale Commerciale Terni  40  CLASSE A IMMOBILIARE DI FUSAROLI ELEONORA 3
