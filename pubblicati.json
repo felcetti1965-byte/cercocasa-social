@@ -7481,6 +7481,99 @@
    "prezzo": "€ 280.000",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6690"
+  },
+  {
+   "id": 6683,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-01T05:48",
+   "titolo": "Capannone Vendita Ponte Felcino",
+   "prezzo": "€ 410.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6683/copertina-19d8c60842.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6683",
+   "facebook_id": "2117236315653080",
+   "instagram_id": "18159738985527420"
+  },
+  {
+   "id": 6622,
+   "sei": "affitto-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-01T05:52",
+   "titolo": "Afficcio Ufficio Via Settevalli",
+   "prezzo": "",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6622/copertina-54a92eef71.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6622",
+   "facebook_id": "2325024761744095",
+   "instagram_id": "18123302239803566"
+  },
+  {
+   "id": 5572,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-01T05:57",
+   "titolo": "Appartamento all’asta a Collazzone, Frazione Collepepe, Via Tiberina – piano 1, 3 locali",
+   "prezzo": "€ 51.230",
+   "comune": "Collazzone",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5572/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5572",
+   "facebook_id": "1812197040905767",
+   "instagram_id": "17953564869367847"
+  },
+  {
+   "id": 6624,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-01T06:01",
+   "titolo": "Vendita Area Edificabile Ponte San Giovanni",
+   "prezzo": "€ 250.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6624/copertina-f40252e7b4.webp",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6624",
+   "facebook_id": "1502870897845003",
+   "instagram_id": "18123598787161564"
+  },
+  {
+   "id": 6303,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-01T06:06",
+   "titolo": "Appartamento all’asta a Todi, Località Ponterio 124 – piano 2, 10 locali",
+   "prezzo": "€ 81.230",
+   "comune": "Todi",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6303/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6303",
+   "facebook_id": "1513647624078743",
+   "instagram_id": "18045833582852310"
+  },
+  {
+   "id": 6634,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b3743b109e591005af39eba",
+   "data": "2027-01-01T06:12:04",
+   "titolo": "Bilocale Piano Alto arredato Disponibile dal 01.02.27",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6634"
   }
  ],
  "versione": 7

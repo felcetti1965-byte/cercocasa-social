@@ -1,13 +1,13 @@
-# TikTok del 31/12/2026
+# TikTok del 01/01/2027
 
-## Vendita Perugia
+## Affitto Perugia
 
 ```
-🏠 Perugia – Via Oberdan | Elegante Appartamento su Due Livelli nel Cuore del Centro Storico
-🏠 Nuova in vendita a Perugia: € 280.000
-4 locali · 2 bagni · 145 m²
+🏠 Bilocale Piano Alto arredato Disponibile dal 01.02.27
+🏠 Nuova in vendita a Perugia: 
+2 locali · 1 bagno
 Annuncio di IMMOBILIARE TREBBI
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6690) · link in bio
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6634) · link in bio
 #perugia #umbria #casainvendita #case #immobiliare
 ```
