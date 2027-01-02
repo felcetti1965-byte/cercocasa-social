@@ -1,13 +1,13 @@
-# TikTok del 01/01/2027
+# TikTok del 02/01/2027
 
 ## Affitto Perugia
 
 ```
-🏠 Bilocale Piano Alto arredato Disponibile dal 01.02.27
-🏠 Nuova in vendita a Perugia: 
-2 locali · 1 bagno
-Annuncio di IMMOBILIARE TREBBI
+🏠 Affitto Appartamento Centro Perugia
+🔑 In affitto a Perugia: 
+3 locali · 1 bagno · 53 m²
+Annuncio di QUALITY LIVING IMMOBILIARE
 💬 Quanto avresti detto? Scrivilo nei commenti
-👉 Foto e contatti su www.cercocasaumbria.it (codice 6634) · link in bio
-#perugia #umbria #casainvendita #case #immobiliare
+👉 Foto e contatti su www.cercocasaumbria.it (codice 6648) · link in bio
+#perugia #umbria #casainaffitto #case #immobiliare
 ```

@@ -7574,6 +7574,83 @@
    "prezzo": "",
    "comune": "Perugia",
    "url": "https://www.cercocasaumbria.it/immobile.php?id=6634"
+  },
+  {
+   "id": 6575,
+   "sei": "vendita-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-02T05:53",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione con Doppia Terrazza",
+   "prezzo": "€ 110.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6575/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6575",
+   "facebook_id": "1506282695030358",
+   "instagram_id": "18136959568946169"
+  },
+  {
+   "id": 3378,
+   "sei": "asta-perugia",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-02T05:58",
+   "titolo": "Appartamento all’asta a Marsciano, Vicolo Chiuso – piano 1, 7 locali",
+   "prezzo": "€ 51.975",
+   "comune": "Marsciano",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/3378/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=3378",
+   "facebook_id": "2219545215316615",
+   "instagram_id": "17920074984596721"
+  },
+  {
+   "id": 6574,
+   "sei": "vendita-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-02T06:03",
+   "titolo": "Luminoso Bilocale di Nuova Costruzione in Classe A",
+   "prezzo": "€ 105.000",
+   "comune": "Perugia",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/6574/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6574",
+   "facebook_id": "2568564813672487",
+   "instagram_id": "18033273881869092"
+  },
+  {
+   "id": 5400,
+   "sei": "asta-perugia-2",
+   "social": [
+    "facebook",
+    "instagram"
+   ],
+   "data": "2027-01-02T06:07",
+   "titolo": "Appartamento all’asta a Foligno, Via Fiamenga – 2 locali",
+   "prezzo": "€ 75.723",
+   "comune": "Foligno",
+   "foto": "https://www.cercocasaumbria.it/uploads/properties/5400/miogest-1.jpg",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=5400",
+   "facebook_id": "2456334238236899",
+   "instagram_id": "18150026899721050"
+  },
+  {
+   "id": 6648,
+   "tt": "affitto-perugia",
+   "social": [
+    "tiktok"
+   ],
+   "tiktok_id": "6b38955d5a284a5ded8fb970",
+   "data": "2027-01-02T06:12:49",
+   "titolo": "Affitto Appartamento Centro Perugia",
+   "prezzo": "",
+   "comune": "Perugia",
+   "url": "https://www.cercocasaumbria.it/immobile.php?id=6648"
   }
  ],
  "versione": 7
