@@ -70,6 +70,9 @@ da_fare = [v for v in voci if not v.get("pubblicato") and not v.get("in_attesa")
 # TikTok: solo i reel (non i caroselli), dal 3 dicembre in poi, uno al giorno
 da_tiktok = [v for v in voci if v.get("video") and not v.get("immagini") and not v.get("tiktok") and not v.get("in_attesa")
              and "2026-12-03" <= v["data"] <= oggi]
+# Facebook: solo i reel con "su_facebook": true nel calendario, uno per volta
+da_facebook = [v for v in voci if v.get("su_facebook") and v.get("video") and not v.get("facebook") and not v.get("in_attesa")
+               and v["data"] <= oggi]
 cambiato = False
 
 if da_fare:
@@ -112,6 +115,20 @@ if da_tiktok and os.environ.get("ZERNIO_KEY"):
             cs.log("TikTok fatto:", r)
         except Exception as e:
             cs.log("TikTok ERRORE:", e)
+
+if da_facebook:
+    f = da_facebook[0]
+    cs.log("Facebook:", f["video"])
+    if prova:
+        cs.log("PROVA: non pubblico su Facebook")
+    else:
+        try:
+            r = cs.pubblica_facebook(str(CAL.parent / f["video"]), f["testo"])
+            if r:
+                f["facebook"] = str(r); cambiato = True
+                cs.log("Facebook fatto:", r)
+        except Exception as e:
+            cs.log("Facebook ERRORE:", e)
 
 if cambiato:
     CAL.write_text(json.dumps(voci, ensure_ascii=False, indent=2) + "\n")

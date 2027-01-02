@@ -36,6 +36,7 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           ZERNIO_KEY: ${{ secrets.ZERNIO_KEY }}
         run: |
           ARG=""
